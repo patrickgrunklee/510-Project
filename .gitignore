@@ -1,6 +1,10 @@
 # Python bytecode (regenerated on every run; causes merge conflicts)
 __pycache__/
 *.py[cod]
+*.vsdx
+*.docx
+*.xlsx
+*.pptx
 
 # Jupyter autosave
 .ipynb_checkpoints/
