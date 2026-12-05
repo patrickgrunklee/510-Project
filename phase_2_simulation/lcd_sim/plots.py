@@ -7,7 +7,8 @@ import pandas as pd
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.patches import FancyArrowPatch, FancyBboxPatch, Patch
 
-from .params import CELLS, FLOW_EDGES, MIN_PER_DAY, MIN_PER_WEEK, MODELS, STATION_INFO, STATIONS
+from .params import (CELLS, FLOW_EDGES, MIN_PER_DAY, MIN_PER_WEEK, MIN_PER_YEAR,
+                     MODELS, ROUTING, STATION_INFO, STATIONS)
 
 # ---------------------------------------------------------------- palette
 SURFACE, INK, INK2, MUTED, GRID, AXIS = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e1e0d9", "#c3c2b7"
@@ -139,6 +140,89 @@ def _warm_days(ax, res):
         ax.axvspan(0.5, w + 0.5, color=GRID, alpha=0.45, lw=0, zorder=0)
         ax.text((w + 1) / 2, 0.98, "warm-up", transform=ax.get_xaxis_transform(),
                 ha="center", va="top", fontsize=7, color=MUTED)
+
+
+def wip_spc(res):
+    """Post-warm-up total WIP I-MR statistics at the trace sampling interval.
+
+    Limits are descriptive: consecutive inventory samples are autocorrelated.
+    Count basis is live component/assembly items, including queues and matching.
+    """
+    if res.trace.empty:
+        raise ValueError("WIP SPC requires a simulation run with keep_logs=True")
+    sc = res.scenario
+    end = sc.warmup_min + sc.run_min
+    d = res.trace.loc[(res.trace.t >= sc.warmup_min) & (res.trace.t < end),
+                      ["t", "WIP"]].sort_values("t").reset_index(drop=True).copy()
+    if len(d) < 2:
+        raise ValueError("WIP SPC requires at least two post-warm-up samples")
+    d["Week"] = (d.t - sc.warmup_min) / MIN_PER_WEEK
+    d["MR"] = d.WIP.diff().abs()
+    cl, mr = d.WIP.mean(), d.MR.mean()
+    d["CL"] = cl
+    d["LCL"] = max(0., cl - 3 * mr / 1.128)
+    d["UCL"] = cl + 3 * mr / 1.128
+    d["MR_CL"], d["MR_UCL"] = mr, 3.267 * mr
+    # Original routing processing + load/unload, before efficiency/learning.
+    # Equivalent to weighted total CT divided by the shared-line takt.
+    d["SWIP"] = sum(sc.demand[m] * sum(
+        r["cycle"] + r["load"] + r["unload"]
+        for r in ROUTING[m].values() if r["cycle"] > 0)
+        for m in MODELS) / MIN_PER_YEAR
+    d["Outside limits"] = (d.WIP < d.LCL) | (d.WIP > d.UCL)
+    return d
+
+
+def plot_wip_spc(res):
+    """Single-panel individuals WIP chart with dots colored by limit crossings.
+
+    This preserves individual samples rather than averaging X-bar subgroups.
+    """
+    d = wip_spc(res)
+    cl, lo, hi, benchmark = (d[c].iloc[0] for c in ("CL", "LCL", "UCL", "SWIP"))
+    with plt.rc_context({"figure.facecolor": "white", "axes.facecolor": "white",
+                         "savefig.facecolor": "white", "axes.grid": False}):
+        fig, ax = plt.subplots(figsize=(16, 9))
+        fig.subplots_adjust(left=.085, right=.89, top=.82, bottom=.13)
+        fig.text(.085, .94, f"Year {res.scenario.year} | Total WIP SPC",
+                 fontsize=28, weight="bold", color="#172b44")
+        for flag, color, label in ((False, "#2563a6", "In control"),
+                                    (True, "#e6503f", "Out of control")):
+            points = d[d["Outside limits"] == flag]
+            ax.scatter(points.Week, points.WIP, s=2, color=color,
+                       edgecolors="none", label=label, zorder=3)
+        for value, label, color, dashed in (
+                (hi, f"UCL  {hi:.1f}", "black", False),
+                (cl, f"Mean  {cl:.1f}", "#455468", False),
+                (lo, f"LCL  {lo:.1f}", "black", False),
+                (benchmark, f"SWIP  {benchmark:.2f}", "#c46b12", False)):
+            ax.axhline(value, color=color, lw=1.2,
+                       linestyle=(0, (5, 5)) if dashed else "-")
+            ax.text(1.012, value, label, transform=ax.get_yaxis_transform(),
+                    va="center", fontsize=11, color=color)
+        ax.set_xlim(0, res.scenario.run_weeks)
+        ax.set_ylim(0, max(d.WIP.max(), hi, benchmark) * 1.10)
+        ax.set_xticks(np.arange(0, np.floor(res.scenario.run_weeks) + 1))
+        ax.grid(axis="y", color="#edf0f4", lw=.8)
+        for spine in ax.spines.values():
+            spine.set_visible(False)
+        ax.tick_params(axis="both", length=0, pad=10, labelsize=13, colors="#596575")
+        ax.set_xlabel("Production week", fontsize=17, color="#455468", labelpad=18)
+        ax.set_ylabel("Total WIP (component / assembly items)", fontsize=17,
+                      color="#455468", labelpad=18)
+        handles = [
+            plt.Line2D([], [], marker="o", linestyle="none", color="#2563a6",
+                       markersize=6, label="In control"),
+            plt.Line2D([], [], marker="o", linestyle="none", color="#e6503f",
+                       markersize=6, label="Out of control"),
+            plt.Line2D([], [], color="black", lw=1.5, label="UCL / LCL"),
+            plt.Line2D([], [], color="#455468", lw=1.5, label="Mean"),
+            plt.Line2D([], [], color="#c46b12", lw=1.5, label="SWIP"),
+        ]
+        ax.legend(handles=handles, loc="lower left", bbox_to_anchor=(0, 1.025),
+                  ncol=5, fontsize=12, frameon=False, borderaxespad=0,
+                  handletextpad=.7, columnspacing=2)
+    return fig
 
 
 def plot_wip(res):

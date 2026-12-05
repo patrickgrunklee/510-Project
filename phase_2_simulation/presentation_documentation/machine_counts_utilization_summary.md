@@ -1,6 +1,6 @@
 # Machine counts and utilization summary
 
-The plan grows from **23 machines/benches in Year 1** to **28 in Year 2** and **34 in Year 3**, across Fabrication and Assembly. Installed equipment value grows from **$137,200** to **$170,400** to **$206,600**. Manual stations (M) are benches; automatic stations (A) are machines. Parallel resources at a station serve all three models; counts are not multiplied by model count.
+The plan grows from **23 machines/benches in Year 1** to **28 in Year 2** and **34 in Year 3**, across Fabrication and Assembly. Manual stations (M) are benches; automatic stations (A) are machines. Parallel resources at a station serve all three models; counts are not multiplied by model count.
 
 Both tested machine reductions were rejected in favor of shorter queues and flow time. The current plan retains **two at 8-A in Year 1** and **three at 6-A in Year 3**. SPC and setup-reduction assumptions remain unchanged. The [8-A](8a_machine_reduction_validation.md) and [6-A](6a_machine_reduction_validation.md) comparisons document the alternatives.
 
@@ -51,34 +51,6 @@ Utilization includes processing and setup, averaged across the parallel machines
 | Assembly | 9 | 12 | 15 |
 | **Plant total** | 23 | 28 | 34 |
 
-## Machine costs by year
-
-Equipment cost is the project purchase price per machine or bench times the number installed. The table shows the total installed equipment value each year and the new purchases needed to move from one year to the next. These figures cover equipment purchases only. They exclude labor, floor space, training, annual operating costs, setup reduction ($204,000) and SPC ($24,000).
-
-| Station | Cell | Unit cost | Year 1 value | Year 2 value | Year 3 value | Added in Year 2 | Added in Year 3 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1-M | Fabrication | $800 | $1,600 | $1,600 | $1,600 | — | — |
-| 2-M | Fabrication | $1,000 | $1,000 | $2,000 | $2,000 | $1,000 | — |
-| 3-A | Fabrication | $9,000 | $9,000 | $9,000 | $18,000 | — | $9,000 |
-| 4-A | Fabrication | $12,000 | $12,000 | $12,000 | $12,000 | — | — |
-| 5-A | Fabrication | $15,000 | $60,000 | $75,000 | $90,000 | $15,000 | $15,000 |
-| 6-A | Fabrication | $8,000 | $16,000 | $16,000 | $24,000 | — | $8,000 |
-| 7-M | Fabrication | $800 | $800 | $800 | $800 | — | — |
-| 8-A | Fabrication | $5,600 | $11,200 | $11,200 | $11,200 | — | — |
-| 9-M | Assembly | $1,500 | $6,000 | $7,500 | $9,000 | $1,500 | $1,500 |
-| 10-M | Assembly | $1,200 | $3,600 | $4,800 | $6,000 | $1,200 | $1,200 |
-| 11-A | Assembly | $14,500 | $14,500 | $29,000 | $29,000 | $14,500 | — |
-| 12-M | Assembly | $1,500 | $1,500 | $1,500 | $3,000 | — | $1,500 |
-| **Plant total** | | | **$137,200** | **$170,400** | **$206,600** | **$33,200** | **$36,200** |
-
-| Cell | Year 1 value | Year 2 value | Year 3 value |
-| --- | ---: | ---: | ---: |
-| Fabrication | $111,600 | $127,600 | $159,600 |
-| Assembly | $25,600 | $42,800 | $47,000 |
-| **Plant total** | **$137,200** | **$170,400** | **$206,600** |
-
-Cumulative equipment purchases over the three years are **$206,600**: $137,200 to start up in Year 1, $33,200 added in Year 2, and $36,200 added in Year 3. Machines bought in earlier years stay in service, so later years only add to them. The two rejected reductions would have saved $5,600 (one 8-A in Year 1) and $8,000 (one 6-A in Year 3).
-
 ## Historical planning utilization — Years 1–3
 
 These are the Phase 1 rough-cut planning estimates stored as `PHASE1_UTIL`. They are reference figures and do not represent the simulated SPC results above.
@@ -102,7 +74,7 @@ These are the Phase 1 rough-cut planning estimates stored as `PHASE1_UTIL`. They
 
 | Source | Purpose |
 | --- | --- |
-| [Simulation parameters](../lcd_sim/params.py) | Current `MACHINES`, equipment unit costs (`STATION_INFO`), and historical `PHASE1_UTIL` |
+| [Simulation parameters](../lcd_sim/params.py) | Current `MACHINES` and historical `PHASE1_UTIL` |
 | [8-A reduction validation](8a_machine_reduction_validation.md) | Rejected Year 1 machine reduction |
 | [6-A reduction validation](6a_machine_reduction_validation.md) | Rejected Year 3 machine reduction |
 | [Heijunka simulation notebook](../heijunka_simulation.ipynb) | Heijunka and SPC scenario settings |
