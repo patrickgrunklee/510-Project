@@ -1,0 +1,18 @@
+{
+  "mean_min": 32.7332739943403,
+  "sigma_min": 8.425052659099393,
+  "lcl_min": 7.458116017042123,
+  "ucl_min": 58.00843197163848,
+  "mr_mean_min": 9.503459399464115,
+  "mr_ucl_min": 31.04780185804926,
+  "mr_lcl_min": 0.0,
+  "displays": 28953,
+  "moving_ranges": 28952,
+  "signals": 1518,
+  "mr_signals": 15,
+  "measurement_weeks": 8,
+  "warmup_weeks": 2,
+  "seed": 1,
+  "rule": "Beyond 3-sigma individuals limits; moving range above D4*MRmean (D4=3.267).",
+  "interpretation": "Pooled mixed-model descriptive I-MR chart; model differences and serial correlation affect limits. Not evidence of statistical control or a specification band."
+}

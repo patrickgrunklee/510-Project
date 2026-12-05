@@ -1,0 +1,293 @@
+{
+  "1": {
+    "stations": {
+      "1-M": {
+        "Machines": 2,
+        "Utilization": 0.5732870739512522
+      },
+      "2-M": {
+        "Machines": 1,
+        "Utilization": 0.8372132730998904
+      },
+      "3-A": {
+        "Machines": 1,
+        "Utilization": 0.6804417589305514
+      },
+      "4-A": {
+        "Machines": 1,
+        "Utilization": 0.4270561002178044
+      },
+      "5-A": {
+        "Machines": 4,
+        "Utilization": 0.7727267286263564
+      },
+      "6-A": {
+        "Machines": 2,
+        "Utilization": 0.6031791083705753
+      },
+      "7-M": {
+        "Machines": 1,
+        "Utilization": 0.2997407407408304
+      },
+      "8-A": {
+        "Machines": 2,
+        "Utilization": 0.4708111242643852
+      },
+      "9-M": {
+        "Machines": 4,
+        "Utilization": 0.8811253130043606
+      },
+      "10-M": {
+        "Machines": 3,
+        "Utilization": 0.9683145584056828
+      },
+      "11-A": {
+        "Machines": 1,
+        "Utilization": 0.9450576901839759
+      },
+      "12-M": {
+        "Machines": 1,
+        "Utilization": 0.8034756796024641
+      }
+    },
+    "checks": {
+      "lot violations (must be 0)": 0,
+      "closed lots with items still owed (must be 0)": 0,
+      "negative owed counts (must be 0)": 0,
+      "finished > EOQ x plan (must be 0)": 0,
+      "max operator utilization (<= 1)": 0.8331873621258852
+    },
+    "operators": {
+      "Fab": 5,
+      "Asm": 9
+    },
+    "throughput": {
+      "M860": {
+        "Finished": 7767.0,
+        "Per week": 970.875,
+        "Demand per week": 966.0,
+        "% of demand": 1.0050465838509317,
+        "Avg flow time (hr)": 0.6752618703990352,
+        "P90 flow time (hr)": 1.173352367625788
+      },
+      "M970": {
+        "Finished": 6206.0,
+        "Per week": 775.75,
+        "Demand per week": 768.0,
+        "% of demand": 1.0100911458333333,
+        "Avg flow time (hr)": 0.8503377369810476,
+        "P90 flow time (hr)": 1.339953036747723
+      },
+      "M1080": {
+        "Finished": 5873.0,
+        "Per week": 734.125,
+        "Demand per week": 728.0,
+        "% of demand": 1.0084134615384615,
+        "Avg flow time (hr)": 0.904857414122456,
+        "P90 flow time (hr)": 1.3898312345334731
+      },
+      "Total": {
+        "Finished": 19846.0,
+        "Per week": 2480.75,
+        "Demand per week": 2462.0,
+        "% of demand": 1.0076157595450852,
+        "Avg flow time (hr)": 0.7979533677433676,
+        "P90 flow time (hr)": 1.3147088679193226
+      }
+    }
+  },
+  "2": {
+    "stations": {
+      "1-M": {
+        "Machines": 2,
+        "Utilization": 0.6911059852188257
+      },
+      "2-M": {
+        "Machines": 2,
+        "Utilization": 0.5059336103232313
+      },
+      "3-A": {
+        "Machines": 1,
+        "Utilization": 0.831347774143712
+      },
+      "4-A": {
+        "Machines": 1,
+        "Utilization": 0.5099388496678549
+      },
+      "5-A": {
+        "Machines": 5,
+        "Utilization": 0.7548780747376125
+      },
+      "6-A": {
+        "Machines": 2,
+        "Utilization": 0.7363730935917379
+      },
+      "7-M": {
+        "Machines": 1,
+        "Utilization": 0.34506494381706476
+      },
+      "8-A": {
+        "Machines": 2,
+        "Utilization": 0.569987145265574
+      },
+      "9-M": {
+        "Machines": 5,
+        "Utilization": 0.8576652208050156
+      },
+      "10-M": {
+        "Machines": 4,
+        "Utilization": 0.8801308529836208
+      },
+      "11-A": {
+        "Machines": 2,
+        "Utilization": 0.5699995092517325
+      },
+      "12-M": {
+        "Machines": 1,
+        "Utilization": 0.9630933384064111
+      }
+    },
+    "checks": {
+      "lot violations (must be 0)": 0,
+      "closed lots with items still owed (must be 0)": 0,
+      "negative owed counts (must be 0)": 0,
+      "finished > EOQ x plan (must be 0)": 0,
+      "max operator utilization (<= 1)": 0.8272697005170482
+    },
+    "operators": {
+      "Fab": 6,
+      "Asm": 11
+    },
+    "throughput": {
+      "M860": {
+        "Finished": 8992.0,
+        "Per week": 1124.0,
+        "Demand per week": 1110.9,
+        "% of demand": 1.0117922405256998,
+        "Avg flow time (hr)": 0.7051860724587755,
+        "P90 flow time (hr)": 1.1268716353679702
+      },
+      "M970": {
+        "Finished": 7389.0,
+        "Per week": 923.625,
+        "Demand per week": 921.6,
+        "% of demand": 1.002197265625,
+        "Avg flow time (hr)": 0.8688664621220815,
+        "P90 flow time (hr)": 1.2985524201192795
+      },
+      "M1080": {
+        "Finished": 7617.0,
+        "Per week": 952.125,
+        "Demand per week": 946.4,
+        "% of demand": 1.0060492392223161,
+        "Avg flow time (hr)": 0.9258353404224005,
+        "P90 flow time (hr)": 1.3496474962384433
+      },
+      "Total": {
+        "Finished": 23998.0,
+        "Per week": 2999.75,
+        "Demand per week": 2978.9,
+        "% of demand": 1.0069992279029172,
+        "Avg flow time (hr)": 0.8256177698211017,
+        "P90 flow time (hr)": 1.2629711910413122
+      }
+    }
+  },
+  "3": {
+    "stations": {
+      "1-M": {
+        "Machines": 2,
+        "Utilization": 0.8295746435769922
+      },
+      "2-M": {
+        "Machines": 2,
+        "Utilization": 0.6080811638080817
+      },
+      "3-A": {
+        "Machines": 2,
+        "Utilization": 0.508260134802057
+      },
+      "4-A": {
+        "Machines": 1,
+        "Utilization": 0.6075672828479425
+      },
+      "5-A": {
+        "Machines": 6,
+        "Utilization": 0.7684635071807575
+      },
+      "6-A": {
+        "Machines": 3,
+        "Utilization": 0.599799057701123
+      },
+      "7-M": {
+        "Machines": 1,
+        "Utilization": 0.39117958695765376
+      },
+      "8-A": {
+        "Machines": 2,
+        "Utilization": 0.6888735957079606
+      },
+      "9-M": {
+        "Machines": 6,
+        "Utilization": 0.8679161317283576
+      },
+      "10-M": {
+        "Machines": 5,
+        "Utilization": 0.8519396374984118
+      },
+      "11-A": {
+        "Machines": 2,
+        "Utilization": 0.6831042326038803
+      },
+      "12-M": {
+        "Machines": 2,
+        "Utilization": 0.5762130684245925
+      }
+    },
+    "checks": {
+      "lot violations (must be 0)": 0,
+      "closed lots with items still owed (must be 0)": 0,
+      "negative owed counts (must be 0)": 0,
+      "finished > EOQ x plan (must be 0)": 0,
+      "max operator utilization (<= 1)": 0.8490691060789304
+    },
+    "operators": {
+      "Fab": 7,
+      "Asm": 13
+    },
+    "throughput": {
+      "M860": {
+        "Finished": 10273.0,
+        "Per week": 1284.125,
+        "Demand per week": 1277.54,
+        "% of demand": 1.0051544374344443,
+        "Avg flow time (hr)": 0.41596121979847317,
+        "P90 flow time (hr)": 0.620413331639648
+      },
+      "M970": {
+        "Finished": 8847.0,
+        "Per week": 1105.875,
+        "Demand per week": 1105.92,
+        "% of demand": 0.9999593098958333,
+        "Avg flow time (hr)": 0.5874299745140926,
+        "P90 flow time (hr)": 0.7912973051391602
+      },
+      "M1080": {
+        "Finished": 9833.0,
+        "Per week": 1229.125,
+        "Demand per week": 1230.32,
+        "% of demand": 0.9990287079784121,
+        "Avg flow time (hr)": 0.643270494300114,
+        "P90 flow time (hr)": 0.8508410647272406
+      },
+      "Total": {
+        "Finished": 28953.0,
+        "Per week": 3619.125,
+        "Demand per week": 3613.7799999999997,
+        "% of demand": 1.0014790607065178,
+        "Avg flow time (hr)": 0.5455545665723384,
+        "P90 flow time (hr)": 0.7765693181040599
+      }
+    }
+  }
+}

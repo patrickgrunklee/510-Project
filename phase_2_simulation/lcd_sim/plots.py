@@ -470,6 +470,164 @@ def plot_flow_time_spc(res, log=True, zoom=False):
     return fig
 
 
+def plot_flow_time_spc_presentation(res):
+    """Slide-ready individuals charts; retain every observation and raw I limits.
+
+    Uses a common linear scale in minutes. Omits Western Electric point colors
+    and 1/2-sigma zones; the detailed diagnostic plot remains available above.
+    """
+    spc = flow_time_spc(res)
+    colors = dict(zip(MODELS, ("#2563a6", "#c45a2a", "#16816b")))
+    with plt.rc_context({"font.family": "sans-serif", "font.size": 14,
+                         "axes.grid": False, "figure.facecolor": "white",
+                         "axes.facecolor": "white", "savefig.facecolor": "white"}):
+        fig, axes = plt.subplots(3, 1, figsize=(16, 9), sharex=True, sharey=True)
+        fig.subplots_adjust(left=0.075, right=0.97, top=0.80, bottom=0.17, hspace=0.50)
+        ymax = max(30, np.ceil(spc.x.max() * 60 / 30) * 30)
+        weeks = res.T / MIN_PER_WEEK
+        for ax, model in zip(axes, MODELS):
+            d = spc[spc.Model == model]
+            cl, lower, upper = (d[c].iloc[0] * 60 for c in ("CL", "-3σ", "+3σ"))
+            x = d.Hour * 60 / MIN_PER_WEEK
+            ax.axhspan(lower, upper, color="#dfe5eb", alpha=0.85, zorder=1)
+            ax.axhline(cl, color="#455468", lw=1.1, zorder=3)
+            for limit in (lower, upper):
+                ax.axhline(limit, color="#8793a1", lw=0.7, ls=(0, (4, 4)), zorder=2)
+            ax.plot(x, d.x * 60, color=colors[model], lw=0.75, alpha=0.9, zorder=4)
+            ax.set_xlim(0, weeks)
+            ax.set_ylim(0, ymax)
+            ax.set_yticks(np.linspace(0, ymax, 5))
+            ax.set_xticks(np.arange(0, np.floor(weeks) + 1))
+            ax.tick_params(axis="both", labelsize=12, colors="#596575", length=0, pad=8)
+            ax.grid(axis="y", color="#edf0f3", lw=0.8)
+            for spine in ax.spines.values():
+                spine.set_visible(False)
+            ax.set_title(model, loc="left", fontsize=18, fontweight="bold", color=colors[model], pad=12)
+            ax.set_title(f"Average {cl:.1f} min    ·    P90 {d.x.quantile(.9) * 60:.1f} min",
+                         loc="right", fontsize=14, fontweight="normal", color="#455468", pad=12)
+        axes[-1].set_xlabel("Production week after warm-up", fontsize=14, labelpad=12, color="#455468")
+        fig.text(0.02, 0.49, "Display flow time (minutes)", rotation=90,
+                 va="center", fontsize=14, color="#455468")
+        fig.text(0.075, 0.94, f"Year {res.scenario.year} | Flow time control charts", fontsize=27,
+                 fontweight="bold", color="#172b44")
+        fig.text(0.075, 0.895,
+                 f"{sum(res.scenario.machines.values())} machines / benches  ·  "
+                 f"{weeks:g} measured weeks  ·  One observation per finished display",
+                 fontsize=15, color="#596575")
+        fig.text(0.075, 0.09,
+                 "Solid reference = mean     Shaded band = individuals control limits (±3σ, moving-range estimate)",
+                 fontsize=12, color="#596575")
+        fig.text(0.075, 0.055,
+                 "All observations retained. Run-rule flags omitted for clarity; consecutive displays are correlated.",
+                 fontsize=11, color="#778393")
+    return fig
+
+
+def volume_weighted_flow_time(res):
+    """Hourly flow-time means over all completed displays (volume-weighted mix).
+
+    Each display has equal weight. Equivalently, weight each model's hourly
+    mean by its actual completed count in that hour. Empty hours remain NaN.
+    """
+    f = res.flow.copy()
+    f["Hour"] = ((f.Done - res.scenario.warmup_min) // 60).astype(int)
+    tab = f.groupby("Hour").agg(Displays=("Part", "count"),
+                               Total_flow_min=("Flow time (hr)", lambda x: x.sum() * 60))
+    tab = tab.reindex(range(int(np.ceil(res.T / 60))))
+    tab["Mean_flow_min"] = tab.Total_flow_min / tab.Displays
+    tab["Week"] = (tab.index + 0.5) * 60 / MIN_PER_WEEK
+    return tab
+
+
+def plot_volume_weighted_flow_time(res):
+    """Minimal slide chart of hourly volume-weighted flow time in minutes."""
+    tab = volume_weighted_flow_time(res)
+    overall = res.flow["Flow time (hr)"].mean() * 60
+    with plt.rc_context({"figure.facecolor": "white", "axes.facecolor": "white",
+                         "savefig.facecolor": "white", "axes.grid": False}):
+        fig, ax = plt.subplots(figsize=(16, 9))
+        fig.subplots_adjust(left=0.085, right=0.97, top=0.84, bottom=0.13)
+        ax.plot(tab.Week, tab.Mean_flow_min, color="#2563a6", lw=1.8)
+        ax.axhline(overall, color="#8b97a6", lw=1.2, ls=(0, (5, 5)))
+        ax.set_xlim(0, res.T / MIN_PER_WEEK)
+        ymax = max(30, np.ceil(tab.Mean_flow_min.max() / 15) * 15)
+        ax.set_ylim(0, ymax)
+        ax.set_yticks(np.arange(0, ymax + 1, 15))
+        ax.set_xticks(np.arange(0, np.floor(res.T / MIN_PER_WEEK) + 1))
+        ax.grid(axis="y", color="#e9edf2", lw=0.8)
+        for spine in ax.spines.values():
+            spine.set_visible(False)
+        ax.tick_params(axis="both", length=0, pad=10, labelsize=15, colors="#596575")
+        ax.set_xlabel("Production week", fontsize=17, color="#455468", labelpad=18)
+        ax.set_ylabel("Hourly average flow time (minutes)", fontsize=17, color="#455468", labelpad=18)
+        fig.text(0.085, 0.93, f"Year {res.scenario.year} | Volume-weighted flow time",
+                 fontsize=28, fontweight="bold", color="#172b44")
+        ax.text(0.99, 0.97, f"Overall average  {overall:.1f} min",
+                transform=ax.transAxes, ha="right", va="top", fontsize=15,
+                color="#596575")
+    return fig
+
+
+def pooled_flow_time_spc(res):
+    """Pooled individuals/moving-range chart, one completed display per row.
+
+    Completion order defines consecutive observations. This describes the
+    observed mixed-model stream; model differences contribute to its limits.
+    """
+    d = res.flow.sort_values(["Done", "Part"]).copy().reset_index(drop=True)
+    d["Flow_min"] = d["Flow time (hr)"] * 60
+    d["Week"] = (d.Done - res.scenario.warmup_min) / MIN_PER_WEEK
+    d["MR"] = d.Flow_min.diff().abs()
+    mean, mr_mean = d.Flow_min.mean(), d.MR.mean()
+    sigma = mr_mean / 1.128
+    lower, upper = max(0.0, mean - 3 * sigma), mean + 3 * sigma
+    d["I_signal"] = (d.Flow_min < lower) | (d.Flow_min > upper)
+    d["MR_signal"] = d.MR > 3.267 * mr_mean
+    d.attrs.update(mean_min=mean, sigma_min=sigma, lcl_min=lower, ucl_min=upper,
+                   mr_mean_min=mr_mean, mr_ucl_min=3.267 * mr_mean, mr_lcl_min=0.0)
+    return d
+
+
+def plot_pooled_flow_time_spc(res):
+    """Slide-ready individuals chart: one point per display, no time averaging."""
+    d = pooled_flow_time_spc(res)
+    limits = d.attrs
+    with plt.rc_context({"figure.facecolor": "white", "axes.facecolor": "white",
+                         "savefig.facecolor": "white", "axes.grid": False}):
+        fig, ax = plt.subplots(figsize=(16, 9))
+        axes = [ax]
+        fig.subplots_adjust(left=0.085, right=0.89, top=0.85, bottom=0.12, hspace=0.25)
+        for ax, value, flag, mean, lower, upper, label in (
+            (axes[0], "Flow_min", "I_signal", limits["mean_min"], limits["lcl_min"],
+             limits["ucl_min"], "Flow time (minutes)"),):
+            ok = d[value].notna() & ~d[flag]
+            bad = d[value].notna() & d[flag]
+            ax.scatter(d.loc[ok, "Week"], d.loc[ok, value], s=2.5,
+                       color="#2563a6", alpha=0.45, linewidths=0, rasterized=True)
+            ax.scatter(d.loc[bad, "Week"], d.loc[bad, value], s=4,
+                       color="#d45540", alpha=0.8, linewidths=0, rasterized=True)
+            for y, name, dash in ((upper, "UCL", True), (mean, "Mean", False), (lower, "LCL", True)):
+                ax.axhline(y, color="#748397" if dash else "#34465d", lw=1.1,
+                           ls=(0, (5, 5)) if dash else "-")
+                ax.text(1.012, y, f"{name}  {y:.1f}", transform=ax.get_yaxis_transform(),
+                        va="center", fontsize=12, color="#455468")
+            ax.set_ylim(0, max(d[value].max(), upper) * 1.08)
+            ax.set_xlim(0, res.T / MIN_PER_WEEK)
+            ax.grid(axis="y", color="#edf0f3", lw=0.8)
+            ax.set_ylabel(label, fontsize=16, labelpad=15, color="#455468")
+            ax.tick_params(axis="both", labelsize=13, length=0, pad=8, colors="#596575")
+            for spine in ax.spines.values():
+                spine.set_visible(False)
+        axes[-1].set_xticks(np.arange(0, np.floor(res.T / MIN_PER_WEEK) + 1))
+        axes[-1].set_xlabel("Production week", fontsize=16, labelpad=15, color="#455468")
+        fig.text(0.085, 0.94, f"Year {res.scenario.year} | Flow time SPC", fontsize=28,
+                 fontweight="bold", color="#172b44")
+        handles = [plt.Line2D([], [], marker="o", ls="", color=color, markersize=6, label=label)
+                   for color, label in (("#2563a6", "In control"), ("#d45540", "Out of control"))]
+        axes[0].legend(handles=handles, loc="upper left", frameon=False, ncol=2, fontsize=12)
+    return fig
+
+
 def plot_throughput(res):
     f = res.flow.copy()
     f["Week"] = ((f.Done - res.scenario.warmup_min) // MIN_PER_WEEK).astype(int) + 1

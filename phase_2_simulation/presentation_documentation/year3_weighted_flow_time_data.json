@@ -1,0 +1,4224 @@
+{
+  "overall_mean_min": 32.7332739943403,
+  "finished": 28953,
+  "models": {
+    "M860": {
+      "finished": 10273,
+      "mean_min": 24.95767318790839
+    },
+    "M970": {
+      "finished": 8847,
+      "mean_min": 35.24579847084556
+    },
+    "M1080": {
+      "finished": 9833,
+      "mean_min": 38.596229658006834
+    }
+  },
+  "bin_minutes": 60,
+  "seed": 1,
+  "measurement_weeks": 8,
+  "warmup_weeks": 2,
+  "hourly": [
+    {
+      "Hour": 0,
+      "Displays": 47,
+      "Total_flow_min": 1377.0796133697768,
+      "Mean_flow_min": 29.299566241910146,
+      "Week": 0.006666666666666667
+    },
+    {
+      "Hour": 1,
+      "Displays": 51,
+      "Total_flow_min": 1450.3889515005847,
+      "Mean_flow_min": 28.43899904903107,
+      "Week": 0.02
+    },
+    {
+      "Hour": 2,
+      "Displays": 49,
+      "Total_flow_min": 1339.0830756817447,
+      "Mean_flow_min": 27.32822603432132,
+      "Week": 0.03333333333333333
+    },
+    {
+      "Hour": 3,
+      "Displays": 51,
+      "Total_flow_min": 1438.7890678819422,
+      "Mean_flow_min": 28.211550350626318,
+      "Week": 0.04666666666666667
+    },
+    {
+      "Hour": 4,
+      "Displays": 50,
+      "Total_flow_min": 1360.3446792565849,
+      "Mean_flow_min": 27.2068935851317,
+      "Week": 0.06
+    },
+    {
+      "Hour": 5,
+      "Displays": 48,
+      "Total_flow_min": 1318.8387038339224,
+      "Mean_flow_min": 27.475806329873382,
+      "Week": 0.07333333333333333
+    },
+    {
+      "Hour": 6,
+      "Displays": 47,
+      "Total_flow_min": 1261.67861379014,
+      "Mean_flow_min": 26.844225825322127,
+      "Week": 0.08666666666666667
+    },
+    {
+      "Hour": 7,
+      "Displays": 47,
+      "Total_flow_min": 1294.1918062455716,
+      "Mean_flow_min": 27.53599587756535,
+      "Week": 0.1
+    },
+    {
+      "Hour": 8,
+      "Displays": 52,
+      "Total_flow_min": 1408.6918502593273,
+      "Mean_flow_min": 27.09022788960245,
+      "Week": 0.11333333333333333
+    },
+    {
+      "Hour": 9,
+      "Displays": 48,
+      "Total_flow_min": 1321.9996493895724,
+      "Mean_flow_min": 27.541659362282758,
+      "Week": 0.12666666666666668
+    },
+    {
+      "Hour": 10,
+      "Displays": 34,
+      "Total_flow_min": 1488.1131481443972,
+      "Mean_flow_min": 43.76803376895286,
+      "Week": 0.14
+    },
+    {
+      "Hour": 11,
+      "Displays": 48,
+      "Total_flow_min": 1951.9289127578907,
+      "Mean_flow_min": 40.665185682456055,
+      "Week": 0.15333333333333332
+    },
+    {
+      "Hour": 12,
+      "Displays": 48,
+      "Total_flow_min": 1902.9596672031782,
+      "Mean_flow_min": 39.64499306673288,
+      "Week": 0.16666666666666666
+    },
+    {
+      "Hour": 13,
+      "Displays": 56,
+      "Total_flow_min": 1910.8602642979422,
+      "Mean_flow_min": 34.12250471960611,
+      "Week": 0.18
+    },
+    {
+      "Hour": 14,
+      "Displays": 52,
+      "Total_flow_min": 1470.787560820314,
+      "Mean_flow_min": 28.28437616962142,
+      "Week": 0.19333333333333333
+    },
+    {
+      "Hour": 15,
+      "Displays": 44,
+      "Total_flow_min": 1352.9879723922877,
+      "Mean_flow_min": 30.749726645279267,
+      "Week": 0.20666666666666667
+    },
+    {
+      "Hour": 16,
+      "Displays": 52,
+      "Total_flow_min": 1502.6267926351286,
+      "Mean_flow_min": 28.896669089137088,
+      "Week": 0.22
+    },
+    {
+      "Hour": 17,
+      "Displays": 49,
+      "Total_flow_min": 1323.8611785981775,
+      "Mean_flow_min": 27.017575073432194,
+      "Week": 0.23333333333333334
+    },
+    {
+      "Hour": 18,
+      "Displays": 48,
+      "Total_flow_min": 1309.5347695666842,
+      "Mean_flow_min": 27.281974365972587,
+      "Week": 0.24666666666666667
+    },
+    {
+      "Hour": 19,
+      "Displays": 49,
+      "Total_flow_min": 1339.3292333305305,
+      "Mean_flow_min": 27.333249659806746,
+      "Week": 0.26
+    },
+    {
+      "Hour": 20,
+      "Displays": 47,
+      "Total_flow_min": 1310.0045196463343,
+      "Mean_flow_min": 27.87243658821988,
+      "Week": 0.2733333333333333
+    },
+    {
+      "Hour": 21,
+      "Displays": 49,
+      "Total_flow_min": 1321.983981331592,
+      "Mean_flow_min": 26.979264925134533,
+      "Week": 0.2866666666666667
+    },
+    {
+      "Hour": 22,
+      "Displays": 49,
+      "Total_flow_min": 1320.1854802249327,
+      "Mean_flow_min": 26.942560820916995,
+      "Week": 0.3
+    },
+    {
+      "Hour": 23,
+      "Displays": 46,
+      "Total_flow_min": 1266.235427003052,
+      "Mean_flow_min": 27.526857108762,
+      "Week": 0.31333333333333335
+    },
+    {
+      "Hour": 24,
+      "Displays": 48,
+      "Total_flow_min": 1331.3507583754654,
+      "Mean_flow_min": 27.736474132822195,
+      "Week": 0.32666666666666666
+    },
+    {
+      "Hour": 25,
+      "Displays": 50,
+      "Total_flow_min": 1367.3465901541583,
+      "Mean_flow_min": 27.346931803083166,
+      "Week": 0.34
+    },
+    {
+      "Hour": 26,
+      "Displays": 44,
+      "Total_flow_min": 1242.7262901345493,
+      "Mean_flow_min": 28.243779321239757,
+      "Week": 0.35333333333333333
+    },
+    {
+      "Hour": 27,
+      "Displays": 48,
+      "Total_flow_min": 1764.465899442872,
+      "Mean_flow_min": 36.759706238393164,
+      "Week": 0.36666666666666664
+    },
+    {
+      "Hour": 28,
+      "Displays": 49,
+      "Total_flow_min": 1365.1038686063002,
+      "Mean_flow_min": 27.85926262461837,
+      "Week": 0.38
+    },
+    {
+      "Hour": 29,
+      "Displays": 46,
+      "Total_flow_min": 1262.3666456177034,
+      "Mean_flow_min": 27.442753165602248,
+      "Week": 0.3933333333333333
+    },
+    {
+      "Hour": 30,
+      "Displays": 50,
+      "Total_flow_min": 1357.1166119487807,
+      "Mean_flow_min": 27.142332238975612,
+      "Week": 0.4066666666666667
+    },
+    {
+      "Hour": 31,
+      "Displays": 48,
+      "Total_flow_min": 1324.1688537812752,
+      "Mean_flow_min": 27.58685112044323,
+      "Week": 0.42
+    },
+    {
+      "Hour": 32,
+      "Displays": 48,
+      "Total_flow_min": 1308.087314169361,
+      "Mean_flow_min": 27.25181904519502,
+      "Week": 0.43333333333333335
+    },
+    {
+      "Hour": 33,
+      "Displays": 47,
+      "Total_flow_min": 1289.058795086252,
+      "Mean_flow_min": 27.426782874175576,
+      "Week": 0.44666666666666666
+    },
+    {
+      "Hour": 34,
+      "Displays": 49,
+      "Total_flow_min": 1319.484266114754,
+      "Mean_flow_min": 26.928250328872533,
+      "Week": 0.46
+    },
+    {
+      "Hour": 35,
+      "Displays": 50,
+      "Total_flow_min": 1343.007804582312,
+      "Mean_flow_min": 26.86015609164624,
+      "Week": 0.47333333333333333
+    },
+    {
+      "Hour": 36,
+      "Displays": 47,
+      "Total_flow_min": 1275.515619999329,
+      "Mean_flow_min": 27.13863021275168,
+      "Week": 0.4866666666666667
+    },
+    {
+      "Hour": 37,
+      "Displays": 49,
+      "Total_flow_min": 1343.3691224590711,
+      "Mean_flow_min": 27.415696376715736,
+      "Week": 0.5
+    },
+    {
+      "Hour": 38,
+      "Displays": 46,
+      "Total_flow_min": 1253.3559176838464,
+      "Mean_flow_min": 27.24686777573579,
+      "Week": 0.5133333333333333
+    },
+    {
+      "Hour": 39,
+      "Displays": 50,
+      "Total_flow_min": 1350.8921902047532,
+      "Mean_flow_min": 27.017843804095065,
+      "Week": 0.5266666666666666
+    },
+    {
+      "Hour": 40,
+      "Displays": 49,
+      "Total_flow_min": 1347.3427850171483,
+      "Mean_flow_min": 27.496791530962213,
+      "Week": 0.54
+    },
+    {
+      "Hour": 41,
+      "Displays": 45,
+      "Total_flow_min": 1225.233514691121,
+      "Mean_flow_min": 27.227411437580464,
+      "Week": 0.5533333333333333
+    },
+    {
+      "Hour": 42,
+      "Displays": 51,
+      "Total_flow_min": 1386.0291102915962,
+      "Mean_flow_min": 27.177041378266594,
+      "Week": 0.5666666666666667
+    },
+    {
+      "Hour": 43,
+      "Displays": 48,
+      "Total_flow_min": 1308.3619797169576,
+      "Mean_flow_min": 27.257541244103283,
+      "Week": 0.58
+    },
+    {
+      "Hour": 44,
+      "Displays": 46,
+      "Total_flow_min": 1256.0163617617259,
+      "Mean_flow_min": 27.304703516559258,
+      "Week": 0.5933333333333334
+    },
+    {
+      "Hour": 45,
+      "Displays": 47,
+      "Total_flow_min": 1340.758043029033,
+      "Mean_flow_min": 28.52676687295815,
+      "Week": 0.6066666666666667
+    },
+    {
+      "Hour": 46,
+      "Displays": 46,
+      "Total_flow_min": 1339.1070169784502,
+      "Mean_flow_min": 29.11102210822718,
+      "Week": 0.62
+    },
+    {
+      "Hour": 47,
+      "Displays": 48,
+      "Total_flow_min": 1373.5820460355897,
+      "Mean_flow_min": 28.61629262574145,
+      "Week": 0.6333333333333333
+    },
+    {
+      "Hour": 48,
+      "Displays": 46,
+      "Total_flow_min": 1338.08787271921,
+      "Mean_flow_min": 29.088866798243696,
+      "Week": 0.6466666666666666
+    },
+    {
+      "Hour": 49,
+      "Displays": 44,
+      "Total_flow_min": 1383.0307133800306,
+      "Mean_flow_min": 31.432516213182513,
+      "Week": 0.66
+    },
+    {
+      "Hour": 50,
+      "Displays": 37,
+      "Total_flow_min": 1748.9620788359969,
+      "Mean_flow_min": 47.269245373945864,
+      "Week": 0.6733333333333333
+    },
+    {
+      "Hour": 51,
+      "Displays": 50,
+      "Total_flow_min": 2296.9328444367166,
+      "Mean_flow_min": 45.93865688873433,
+      "Week": 0.6866666666666666
+    },
+    {
+      "Hour": 52,
+      "Displays": 45,
+      "Total_flow_min": 2152.1264901167106,
+      "Mean_flow_min": 47.82503311370468,
+      "Week": 0.7
+    },
+    {
+      "Hour": 53,
+      "Displays": 55,
+      "Total_flow_min": 2507.9316337056857,
+      "Mean_flow_min": 45.598756976467016,
+      "Week": 0.7133333333333334
+    },
+    {
+      "Hour": 54,
+      "Displays": 53,
+      "Total_flow_min": 1833.605352157236,
+      "Mean_flow_min": 34.59632739919313,
+      "Week": 0.7266666666666667
+    },
+    {
+      "Hour": 55,
+      "Displays": 50,
+      "Total_flow_min": 1469.103427832284,
+      "Mean_flow_min": 29.38206855664568,
+      "Week": 0.74
+    },
+    {
+      "Hour": 56,
+      "Displays": 48,
+      "Total_flow_min": 1425.8046116945643,
+      "Mean_flow_min": 29.704262743636757,
+      "Week": 0.7533333333333333
+    },
+    {
+      "Hour": 57,
+      "Displays": 48,
+      "Total_flow_min": 1357.5177714150668,
+      "Mean_flow_min": 28.281620237813893,
+      "Week": 0.7666666666666667
+    },
+    {
+      "Hour": 58,
+      "Displays": 43,
+      "Total_flow_min": 1233.2256891589714,
+      "Mean_flow_min": 28.67966718974352,
+      "Week": 0.78
+    },
+    {
+      "Hour": 59,
+      "Displays": 49,
+      "Total_flow_min": 1422.719273961231,
+      "Mean_flow_min": 29.035087223698593,
+      "Week": 0.7933333333333333
+    },
+    {
+      "Hour": 60,
+      "Displays": 50,
+      "Total_flow_min": 1372.240479545737,
+      "Mean_flow_min": 27.444809590914737,
+      "Week": 0.8066666666666666
+    },
+    {
+      "Hour": 61,
+      "Displays": 52,
+      "Total_flow_min": 1409.0473902100512,
+      "Mean_flow_min": 27.09706519634714,
+      "Week": 0.82
+    },
+    {
+      "Hour": 62,
+      "Displays": 48,
+      "Total_flow_min": 1299.397147181084,
+      "Mean_flow_min": 27.070773899605914,
+      "Week": 0.8333333333333334
+    },
+    {
+      "Hour": 63,
+      "Displays": 50,
+      "Total_flow_min": 1354.9585039717458,
+      "Mean_flow_min": 27.099170079434916,
+      "Week": 0.8466666666666667
+    },
+    {
+      "Hour": 64,
+      "Displays": 48,
+      "Total_flow_min": 1303.908395147675,
+      "Mean_flow_min": 27.16475823224323,
+      "Week": 0.86
+    },
+    {
+      "Hour": 65,
+      "Displays": 51,
+      "Total_flow_min": 1387.1470314354556,
+      "Mean_flow_min": 27.198961400695207,
+      "Week": 0.8733333333333333
+    },
+    {
+      "Hour": 66,
+      "Displays": 46,
+      "Total_flow_min": 1266.0628486910375,
+      "Mean_flow_min": 27.523105406326902,
+      "Week": 0.8866666666666667
+    },
+    {
+      "Hour": 67,
+      "Displays": 47,
+      "Total_flow_min": 1276.6139225231855,
+      "Mean_flow_min": 27.161998351557138,
+      "Week": 0.9
+    },
+    {
+      "Hour": 68,
+      "Displays": 48,
+      "Total_flow_min": 1313.0237221664102,
+      "Mean_flow_min": 27.354660878466877,
+      "Week": 0.9133333333333333
+    },
+    {
+      "Hour": 69,
+      "Displays": 50,
+      "Total_flow_min": 1342.8075496023978,
+      "Mean_flow_min": 26.856150992047954,
+      "Week": 0.9266666666666666
+    },
+    {
+      "Hour": 70,
+      "Displays": 48,
+      "Total_flow_min": 1321.9521765073678,
+      "Mean_flow_min": 27.540670343903496,
+      "Week": 0.94
+    },
+    {
+      "Hour": 71,
+      "Displays": 43,
+      "Total_flow_min": 1603.9698012718272,
+      "Mean_flow_min": 37.30162328539133,
+      "Week": 0.9533333333333334
+    },
+    {
+      "Hour": 72,
+      "Displays": 54,
+      "Total_flow_min": 1629.5222474074892,
+      "Mean_flow_min": 30.176337914953503,
+      "Week": 0.9666666666666667
+    },
+    {
+      "Hour": 73,
+      "Displays": 47,
+      "Total_flow_min": 1300.810971660465,
+      "Mean_flow_min": 27.676829184265213,
+      "Week": 0.98
+    },
+    {
+      "Hour": 74,
+      "Displays": 49,
+      "Total_flow_min": 1336.56091212884,
+      "Mean_flow_min": 27.27675330875184,
+      "Week": 0.9933333333333333
+    },
+    {
+      "Hour": 75,
+      "Displays": 51,
+      "Total_flow_min": 1385.0664944512698,
+      "Mean_flow_min": 27.158166557868036,
+      "Week": 1.0066666666666666
+    },
+    {
+      "Hour": 76,
+      "Displays": 47,
+      "Total_flow_min": 1266.350739142954,
+      "Mean_flow_min": 26.943632747722422,
+      "Week": 1.02
+    },
+    {
+      "Hour": 77,
+      "Displays": 49,
+      "Total_flow_min": 1347.1286360272352,
+      "Mean_flow_min": 27.49242114341296,
+      "Week": 1.0333333333333334
+    },
+    {
+      "Hour": 78,
+      "Displays": 49,
+      "Total_flow_min": 1361.2883529424269,
+      "Mean_flow_min": 27.78139495800871,
+      "Week": 1.0466666666666666
+    },
+    {
+      "Hour": 79,
+      "Displays": 46,
+      "Total_flow_min": 1311.9125747807664,
+      "Mean_flow_min": 28.519838582190573,
+      "Week": 1.06
+    },
+    {
+      "Hour": 80,
+      "Displays": 47,
+      "Total_flow_min": 1320.686283402756,
+      "Mean_flow_min": 28.09970815750545,
+      "Week": 1.0733333333333333
+    },
+    {
+      "Hour": 81,
+      "Displays": 49,
+      "Total_flow_min": 1352.93705144249,
+      "Mean_flow_min": 27.610960233520203,
+      "Week": 1.0866666666666667
+    },
+    {
+      "Hour": 82,
+      "Displays": 49,
+      "Total_flow_min": 1353.4317101196937,
+      "Mean_flow_min": 27.621055308565175,
+      "Week": 1.1
+    },
+    {
+      "Hour": 83,
+      "Displays": 45,
+      "Total_flow_min": 1223.744121589998,
+      "Mean_flow_min": 27.194313813111066,
+      "Week": 1.1133333333333333
+    },
+    {
+      "Hour": 84,
+      "Displays": 48,
+      "Total_flow_min": 1325.2193439710409,
+      "Mean_flow_min": 27.608736332730018,
+      "Week": 1.1266666666666667
+    },
+    {
+      "Hour": 85,
+      "Displays": 49,
+      "Total_flow_min": 1341.8510709397706,
+      "Mean_flow_min": 27.384715733464706,
+      "Week": 1.14
+    },
+    {
+      "Hour": 86,
+      "Displays": 49,
+      "Total_flow_min": 1333.7120138259363,
+      "Mean_flow_min": 27.218612527059925,
+      "Week": 1.1533333333333333
+    },
+    {
+      "Hour": 87,
+      "Displays": 50,
+      "Total_flow_min": 1355.4590230991564,
+      "Mean_flow_min": 27.10918046198313,
+      "Week": 1.1666666666666667
+    },
+    {
+      "Hour": 88,
+      "Displays": 49,
+      "Total_flow_min": 1339.4182961032654,
+      "Mean_flow_min": 27.33506726741358,
+      "Week": 1.18
+    },
+    {
+      "Hour": 89,
+      "Displays": 45,
+      "Total_flow_min": 1227.6579667541573,
+      "Mean_flow_min": 27.281288150092387,
+      "Week": 1.1933333333333334
+    },
+    {
+      "Hour": 90,
+      "Displays": 31,
+      "Total_flow_min": 1510.298624419056,
+      "Mean_flow_min": 48.71931046513084,
+      "Week": 1.2066666666666668
+    },
+    {
+      "Hour": 91,
+      "Displays": 53,
+      "Total_flow_min": 2636.412343165006,
+      "Mean_flow_min": 49.74362911632087,
+      "Week": 1.22
+    },
+    {
+      "Hour": 92,
+      "Displays": 51,
+      "Total_flow_min": 2036.421718396583,
+      "Mean_flow_min": 39.92983761561927,
+      "Week": 1.2333333333333334
+    },
+    {
+      "Hour": 93,
+      "Displays": 52,
+      "Total_flow_min": 2130.4024696036886,
+      "Mean_flow_min": 40.9692782616094,
+      "Week": 1.2466666666666666
+    },
+    {
+      "Hour": 94,
+      "Displays": 57,
+      "Total_flow_min": 2081.5983195656413,
+      "Mean_flow_min": 36.519268764309494,
+      "Week": 1.26
+    },
+    {
+      "Hour": 95,
+      "Displays": 52,
+      "Total_flow_min": 1484.5123901845966,
+      "Mean_flow_min": 28.548315195857626,
+      "Week": 1.2733333333333334
+    },
+    {
+      "Hour": 96,
+      "Displays": 47,
+      "Total_flow_min": 1292.389425251571,
+      "Mean_flow_min": 27.49764734577811,
+      "Week": 1.2866666666666666
+    },
+    {
+      "Hour": 97,
+      "Displays": 50,
+      "Total_flow_min": 1366.3759806639682,
+      "Mean_flow_min": 27.327519613279364,
+      "Week": 1.3
+    },
+    {
+      "Hour": 98,
+      "Displays": 50,
+      "Total_flow_min": 1403.9533800438148,
+      "Mean_flow_min": 28.079067600876296,
+      "Week": 1.3133333333333332
+    },
+    {
+      "Hour": 99,
+      "Displays": 12,
+      "Total_flow_min": 359.8944514413234,
+      "Mean_flow_min": 29.99120428677695,
+      "Week": 1.3266666666666667
+    },
+    {
+      "Hour": 100,
+      "Displays": 51,
+      "Total_flow_min": 3862.9792150135727,
+      "Mean_flow_min": 75.7446904904622,
+      "Week": 1.34
+    },
+    {
+      "Hour": 101,
+      "Displays": 53,
+      "Total_flow_min": 3530.7246235278144,
+      "Mean_flow_min": 66.61744572693989,
+      "Week": 1.3533333333333333
+    },
+    {
+      "Hour": 102,
+      "Displays": 58,
+      "Total_flow_min": 3286.8349941913402,
+      "Mean_flow_min": 56.669568865367935,
+      "Week": 1.3666666666666667
+    },
+    {
+      "Hour": 103,
+      "Displays": 56,
+      "Total_flow_min": 2733.415822269135,
+      "Mean_flow_min": 48.81099682623455,
+      "Week": 1.38
+    },
+    {
+      "Hour": 104,
+      "Displays": 58,
+      "Total_flow_min": 2427.740499269675,
+      "Mean_flow_min": 41.8575948149944,
+      "Week": 1.3933333333333333
+    },
+    {
+      "Hour": 105,
+      "Displays": 53,
+      "Total_flow_min": 1733.4621331171277,
+      "Mean_flow_min": 32.70683270032316,
+      "Week": 1.4066666666666667
+    },
+    {
+      "Hour": 106,
+      "Displays": 49,
+      "Total_flow_min": 1431.130002897549,
+      "Mean_flow_min": 29.206734753011204,
+      "Week": 1.42
+    },
+    {
+      "Hour": 107,
+      "Displays": 48,
+      "Total_flow_min": 1469.1905303961323,
+      "Mean_flow_min": 30.608136049919423,
+      "Week": 1.4333333333333333
+    },
+    {
+      "Hour": 108,
+      "Displays": 50,
+      "Total_flow_min": 1463.4296633362792,
+      "Mean_flow_min": 29.268593266725585,
+      "Week": 1.4466666666666668
+    },
+    {
+      "Hour": 109,
+      "Displays": 50,
+      "Total_flow_min": 1391.138525441727,
+      "Mean_flow_min": 27.82277050883454,
+      "Week": 1.46
+    },
+    {
+      "Hour": 110,
+      "Displays": 47,
+      "Total_flow_min": 1361.7970267826208,
+      "Mean_flow_min": 28.974404825162146,
+      "Week": 1.4733333333333334
+    },
+    {
+      "Hour": 111,
+      "Displays": 49,
+      "Total_flow_min": 1411.3553241857462,
+      "Mean_flow_min": 28.80316988134176,
+      "Week": 1.4866666666666666
+    },
+    {
+      "Hour": 112,
+      "Displays": 48,
+      "Total_flow_min": 1423.632026847532,
+      "Mean_flow_min": 29.659000559323584,
+      "Week": 1.5
+    },
+    {
+      "Hour": 113,
+      "Displays": 50,
+      "Total_flow_min": 1460.9116758850578,
+      "Mean_flow_min": 29.218233517701155,
+      "Week": 1.5133333333333334
+    },
+    {
+      "Hour": 114,
+      "Displays": 44,
+      "Total_flow_min": 1288.9055594931635,
+      "Mean_flow_min": 29.29330817029917,
+      "Week": 1.5266666666666666
+    },
+    {
+      "Hour": 115,
+      "Displays": 44,
+      "Total_flow_min": 1613.7817622404527,
+      "Mean_flow_min": 36.676858232737565,
+      "Week": 1.54
+    },
+    {
+      "Hour": 116,
+      "Displays": 56,
+      "Total_flow_min": 1916.1082405969612,
+      "Mean_flow_min": 34.216218582088594,
+      "Week": 1.5533333333333332
+    },
+    {
+      "Hour": 117,
+      "Displays": 50,
+      "Total_flow_min": 1460.5729211978032,
+      "Mean_flow_min": 29.211458423956064,
+      "Week": 1.5666666666666667
+    },
+    {
+      "Hour": 118,
+      "Displays": 47,
+      "Total_flow_min": 1348.7573362457135,
+      "Mean_flow_min": 28.696964600972628,
+      "Week": 1.58
+    },
+    {
+      "Hour": 119,
+      "Displays": 48,
+      "Total_flow_min": 1350.491364303385,
+      "Mean_flow_min": 28.13523675632052,
+      "Week": 1.5933333333333333
+    },
+    {
+      "Hour": 120,
+      "Displays": 48,
+      "Total_flow_min": 1336.5561878278006,
+      "Mean_flow_min": 27.844920579745846,
+      "Week": 1.6066666666666667
+    },
+    {
+      "Hour": 121,
+      "Displays": 50,
+      "Total_flow_min": 1392.9767017161446,
+      "Mean_flow_min": 27.85953403432289,
+      "Week": 1.62
+    },
+    {
+      "Hour": 122,
+      "Displays": 48,
+      "Total_flow_min": 1318.647031157634,
+      "Mean_flow_min": 27.471813149117377,
+      "Week": 1.6333333333333333
+    },
+    {
+      "Hour": 123,
+      "Displays": 46,
+      "Total_flow_min": 1260.508186378538,
+      "Mean_flow_min": 27.402351877794306,
+      "Week": 1.6466666666666667
+    },
+    {
+      "Hour": 124,
+      "Displays": 48,
+      "Total_flow_min": 1318.6038607140981,
+      "Mean_flow_min": 27.470913764877043,
+      "Week": 1.66
+    },
+    {
+      "Hour": 125,
+      "Displays": 51,
+      "Total_flow_min": 1394.2934759089148,
+      "Mean_flow_min": 27.3390877629199,
+      "Week": 1.6733333333333333
+    },
+    {
+      "Hour": 126,
+      "Displays": 49,
+      "Total_flow_min": 1323.1643584112646,
+      "Mean_flow_min": 27.003354253291114,
+      "Week": 1.6866666666666668
+    },
+    {
+      "Hour": 127,
+      "Displays": 46,
+      "Total_flow_min": 1264.2814200779433,
+      "Mean_flow_min": 27.484378697346592,
+      "Week": 1.7
+    },
+    {
+      "Hour": 128,
+      "Displays": 49,
+      "Total_flow_min": 1320.7028850595962,
+      "Mean_flow_min": 26.953120103257064,
+      "Week": 1.7133333333333334
+    },
+    {
+      "Hour": 129,
+      "Displays": 41,
+      "Total_flow_min": 1136.0779103474997,
+      "Mean_flow_min": 27.709217325548774,
+      "Week": 1.7266666666666666
+    },
+    {
+      "Hour": 130,
+      "Displays": 43,
+      "Total_flow_min": 1966.512822102559,
+      "Mean_flow_min": 45.73285632796649,
+      "Week": 1.74
+    },
+    {
+      "Hour": 131,
+      "Displays": 57,
+      "Total_flow_min": 2267.5843701196354,
+      "Mean_flow_min": 39.782181931923425,
+      "Week": 1.7533333333333334
+    },
+    {
+      "Hour": 132,
+      "Displays": 49,
+      "Total_flow_min": 1541.6056703193644,
+      "Mean_flow_min": 31.461340210599275,
+      "Week": 1.7666666666666666
+    },
+    {
+      "Hour": 133,
+      "Displays": 48,
+      "Total_flow_min": 1880.641132154953,
+      "Mean_flow_min": 39.180023586561525,
+      "Week": 1.78
+    },
+    {
+      "Hour": 134,
+      "Displays": 55,
+      "Total_flow_min": 1733.7329449266945,
+      "Mean_flow_min": 31.522417180485355,
+      "Week": 1.7933333333333332
+    },
+    {
+      "Hour": 135,
+      "Displays": 49,
+      "Total_flow_min": 1374.3404540876218,
+      "Mean_flow_min": 28.047764369135137,
+      "Week": 1.8066666666666666
+    },
+    {
+      "Hour": 136,
+      "Displays": 51,
+      "Total_flow_min": 1422.846640023079,
+      "Mean_flow_min": 27.89895372594273,
+      "Week": 1.82
+    },
+    {
+      "Hour": 137,
+      "Displays": 47,
+      "Total_flow_min": 1305.5220683531627,
+      "Mean_flow_min": 27.777065284109845,
+      "Week": 1.8333333333333333
+    },
+    {
+      "Hour": 138,
+      "Displays": 49,
+      "Total_flow_min": 1376.6403022741833,
+      "Mean_flow_min": 28.094700046411905,
+      "Week": 1.8466666666666667
+    },
+    {
+      "Hour": 139,
+      "Displays": 49,
+      "Total_flow_min": 1332.9983403308106,
+      "Mean_flow_min": 27.20404776185328,
+      "Week": 1.86
+    },
+    {
+      "Hour": 140,
+      "Displays": 50,
+      "Total_flow_min": 1392.0145591769979,
+      "Mean_flow_min": 27.840291183539957,
+      "Week": 1.8733333333333333
+    },
+    {
+      "Hour": 141,
+      "Displays": 46,
+      "Total_flow_min": 1273.6333716168558,
+      "Mean_flow_min": 27.68768199167078,
+      "Week": 1.8866666666666667
+    },
+    {
+      "Hour": 142,
+      "Displays": 47,
+      "Total_flow_min": 1307.6268629159388,
+      "Mean_flow_min": 27.821848147147634,
+      "Week": 1.9
+    },
+    {
+      "Hour": 143,
+      "Displays": 46,
+      "Total_flow_min": 1245.1131718963409,
+      "Mean_flow_min": 27.067677649920455,
+      "Week": 1.9133333333333333
+    },
+    {
+      "Hour": 144,
+      "Displays": 51,
+      "Total_flow_min": 1379.1446371590644,
+      "Mean_flow_min": 27.04205170900126,
+      "Week": 1.9266666666666667
+    },
+    {
+      "Hour": 145,
+      "Displays": 48,
+      "Total_flow_min": 1363.4945461146417,
+      "Mean_flow_min": 28.406136377388368,
+      "Week": 1.94
+    },
+    {
+      "Hour": 146,
+      "Displays": 46,
+      "Total_flow_min": 1232.3237311180349,
+      "Mean_flow_min": 26.789646328652932,
+      "Week": 1.9533333333333334
+    },
+    {
+      "Hour": 147,
+      "Displays": 51,
+      "Total_flow_min": 1383.188114932229,
+      "Mean_flow_min": 27.12133558690645,
+      "Week": 1.9666666666666666
+    },
+    {
+      "Hour": 148,
+      "Displays": 47,
+      "Total_flow_min": 1319.9285551803116,
+      "Mean_flow_min": 28.08358628043216,
+      "Week": 1.98
+    },
+    {
+      "Hour": 149,
+      "Displays": 51,
+      "Total_flow_min": 1389.3327816531312,
+      "Mean_flow_min": 27.24181924810061,
+      "Week": 1.9933333333333334
+    },
+    {
+      "Hour": 150,
+      "Displays": 48,
+      "Total_flow_min": 1364.2293931174938,
+      "Mean_flow_min": 28.421445689947788,
+      "Week": 2.006666666666667
+    },
+    {
+      "Hour": 151,
+      "Displays": 45,
+      "Total_flow_min": 1254.6213277412971,
+      "Mean_flow_min": 27.880473949806603,
+      "Week": 2.02
+    },
+    {
+      "Hour": 152,
+      "Displays": 52,
+      "Total_flow_min": 1402.4814992206848,
+      "Mean_flow_min": 26.970798061936247,
+      "Week": 2.033333333333333
+    },
+    {
+      "Hour": 153,
+      "Displays": 47,
+      "Total_flow_min": 1254.9553447954208,
+      "Mean_flow_min": 26.701177548838743,
+      "Week": 2.046666666666667
+    },
+    {
+      "Hour": 154,
+      "Displays": 49,
+      "Total_flow_min": 1351.5036878104984,
+      "Mean_flow_min": 27.581707914499965,
+      "Week": 2.06
+    },
+    {
+      "Hour": 155,
+      "Displays": 49,
+      "Total_flow_min": 1337.8436721971411,
+      "Mean_flow_min": 27.302932085655943,
+      "Week": 2.0733333333333333
+    },
+    {
+      "Hour": 156,
+      "Displays": 46,
+      "Total_flow_min": 1271.2353716551336,
+      "Mean_flow_min": 27.635551557720294,
+      "Week": 2.0866666666666664
+    },
+    {
+      "Hour": 157,
+      "Displays": 46,
+      "Total_flow_min": 1240.107472893029,
+      "Mean_flow_min": 26.958858106370194,
+      "Week": 2.1
+    },
+    {
+      "Hour": 158,
+      "Displays": 49,
+      "Total_flow_min": 1358.1682806771714,
+      "Mean_flow_min": 27.717720013819825,
+      "Week": 2.1133333333333333
+    },
+    {
+      "Hour": 159,
+      "Displays": 40,
+      "Total_flow_min": 1468.0628936013636,
+      "Mean_flow_min": 36.70157234003409,
+      "Week": 2.1266666666666665
+    },
+    {
+      "Hour": 160,
+      "Displays": 55,
+      "Total_flow_min": 1822.6078335350066,
+      "Mean_flow_min": 33.13832424609103,
+      "Week": 2.14
+    },
+    {
+      "Hour": 161,
+      "Displays": 52,
+      "Total_flow_min": 1421.0736528245143,
+      "Mean_flow_min": 27.328339477394504,
+      "Week": 2.1533333333333333
+    },
+    {
+      "Hour": 162,
+      "Displays": 47,
+      "Total_flow_min": 1277.5571865491108,
+      "Mean_flow_min": 27.182067798917252,
+      "Week": 2.1666666666666665
+    },
+    {
+      "Hour": 163,
+      "Displays": 52,
+      "Total_flow_min": 1408.0562389497172,
+      "Mean_flow_min": 27.07800459518687,
+      "Week": 2.18
+    },
+    {
+      "Hour": 164,
+      "Displays": 49,
+      "Total_flow_min": 1332.733531289079,
+      "Mean_flow_min": 27.198643495695492,
+      "Week": 2.1933333333333334
+    },
+    {
+      "Hour": 165,
+      "Displays": 49,
+      "Total_flow_min": 1345.401004377425,
+      "Mean_flow_min": 27.457163354641324,
+      "Week": 2.2066666666666666
+    },
+    {
+      "Hour": 166,
+      "Displays": 50,
+      "Total_flow_min": 1360.1985462236735,
+      "Mean_flow_min": 27.20397092447347,
+      "Week": 2.22
+    },
+    {
+      "Hour": 167,
+      "Displays": 47,
+      "Total_flow_min": 1282.3491369482035,
+      "Mean_flow_min": 27.28402419038731,
+      "Week": 2.2333333333333334
+    },
+    {
+      "Hour": 168,
+      "Displays": 48,
+      "Total_flow_min": 1328.224470450994,
+      "Mean_flow_min": 27.67134313439571,
+      "Week": 2.2466666666666666
+    },
+    {
+      "Hour": 169,
+      "Displays": 37,
+      "Total_flow_min": 1074.0863811386587,
+      "Mean_flow_min": 29.02936165239618,
+      "Week": 2.26
+    },
+    {
+      "Hour": 170,
+      "Displays": 49,
+      "Total_flow_min": 2110.814461218612,
+      "Mean_flow_min": 43.07784614731861,
+      "Week": 2.2733333333333334
+    },
+    {
+      "Hour": 171,
+      "Displays": 56,
+      "Total_flow_min": 1909.1226472653834,
+      "Mean_flow_min": 34.09147584402471,
+      "Week": 2.2866666666666666
+    },
+    {
+      "Hour": 172,
+      "Displays": 44,
+      "Total_flow_min": 1249.9741448938732,
+      "Mean_flow_min": 28.408503293042575,
+      "Week": 2.3
+    },
+    {
+      "Hour": 173,
+      "Displays": 42,
+      "Total_flow_min": 1572.5822807004333,
+      "Mean_flow_min": 37.44243525477222,
+      "Week": 2.3133333333333335
+    },
+    {
+      "Hour": 174,
+      "Displays": 58,
+      "Total_flow_min": 2018.8569703661628,
+      "Mean_flow_min": 34.8078787994166,
+      "Week": 2.3266666666666667
+    },
+    {
+      "Hour": 175,
+      "Displays": 48,
+      "Total_flow_min": 1296.8225896714287,
+      "Mean_flow_min": 27.01713728482143,
+      "Week": 2.34
+    },
+    {
+      "Hour": 176,
+      "Displays": 49,
+      "Total_flow_min": 1362.2807245982988,
+      "Mean_flow_min": 27.801647440781608,
+      "Week": 2.3533333333333335
+    },
+    {
+      "Hour": 177,
+      "Displays": 49,
+      "Total_flow_min": 1351.3988095235256,
+      "Mean_flow_min": 27.57956754129644,
+      "Week": 2.3666666666666667
+    },
+    {
+      "Hour": 178,
+      "Displays": 48,
+      "Total_flow_min": 1323.005193511235,
+      "Mean_flow_min": 27.562608198150727,
+      "Week": 2.38
+    },
+    {
+      "Hour": 179,
+      "Displays": 49,
+      "Total_flow_min": 1366.784864708472,
+      "Mean_flow_min": 27.893568667519837,
+      "Week": 2.3933333333333335
+    },
+    {
+      "Hour": 180,
+      "Displays": 45,
+      "Total_flow_min": 1354.2030967511967,
+      "Mean_flow_min": 30.09340215002659,
+      "Week": 2.4066666666666667
+    },
+    {
+      "Hour": 181,
+      "Displays": 50,
+      "Total_flow_min": 1430.993770009638,
+      "Mean_flow_min": 28.619875400192758,
+      "Week": 2.42
+    },
+    {
+      "Hour": 182,
+      "Displays": 42,
+      "Total_flow_min": 1494.1435701496193,
+      "Mean_flow_min": 35.57484690832427,
+      "Week": 2.433333333333333
+    },
+    {
+      "Hour": 183,
+      "Displays": 44,
+      "Total_flow_min": 1917.3421594060494,
+      "Mean_flow_min": 43.5759581683193,
+      "Week": 2.4466666666666668
+    },
+    {
+      "Hour": 184,
+      "Displays": 53,
+      "Total_flow_min": 2302.0182491624914,
+      "Mean_flow_min": 43.434306587971534,
+      "Week": 2.46
+    },
+    {
+      "Hour": 185,
+      "Displays": 45,
+      "Total_flow_min": 1978.0035134372738,
+      "Mean_flow_min": 43.95563363193942,
+      "Week": 2.473333333333333
+    },
+    {
+      "Hour": 186,
+      "Displays": 47,
+      "Total_flow_min": 2307.3303820464757,
+      "Mean_flow_min": 49.09213578822289,
+      "Week": 2.486666666666667
+    },
+    {
+      "Hour": 187,
+      "Displays": 56,
+      "Total_flow_min": 2454.005664344542,
+      "Mean_flow_min": 43.82152972043825,
+      "Week": 2.5
+    },
+    {
+      "Hour": 188,
+      "Displays": 56,
+      "Total_flow_min": 1998.4548354396757,
+      "Mean_flow_min": 35.686693489994205,
+      "Week": 2.513333333333333
+    },
+    {
+      "Hour": 189,
+      "Displays": 53,
+      "Total_flow_min": 1499.591168474319,
+      "Mean_flow_min": 28.29417299008149,
+      "Week": 2.526666666666667
+    },
+    {
+      "Hour": 190,
+      "Displays": 48,
+      "Total_flow_min": 1326.068240109551,
+      "Mean_flow_min": 27.62642166894898,
+      "Week": 2.54
+    },
+    {
+      "Hour": 191,
+      "Displays": 47,
+      "Total_flow_min": 1382.5917088647327,
+      "Mean_flow_min": 29.4168448694624,
+      "Week": 2.5533333333333332
+    },
+    {
+      "Hour": 192,
+      "Displays": 47,
+      "Total_flow_min": 1411.678016625345,
+      "Mean_flow_min": 30.03570248139032,
+      "Week": 2.566666666666667
+    },
+    {
+      "Hour": 193,
+      "Displays": 48,
+      "Total_flow_min": 1427.103194270072,
+      "Mean_flow_min": 29.731316547293165,
+      "Week": 2.58
+    },
+    {
+      "Hour": 194,
+      "Displays": 47,
+      "Total_flow_min": 1361.2470316107324,
+      "Mean_flow_min": 28.96270280022835,
+      "Week": 2.5933333333333333
+    },
+    {
+      "Hour": 195,
+      "Displays": 51,
+      "Total_flow_min": 1436.3120270802717,
+      "Mean_flow_min": 28.162980923142584,
+      "Week": 2.6066666666666665
+    },
+    {
+      "Hour": 196,
+      "Displays": 50,
+      "Total_flow_min": 1431.7603808096865,
+      "Mean_flow_min": 28.63520761619373,
+      "Week": 2.62
+    },
+    {
+      "Hour": 197,
+      "Displays": 51,
+      "Total_flow_min": 1387.1130444137927,
+      "Mean_flow_min": 27.19829498850574,
+      "Week": 2.6333333333333333
+    },
+    {
+      "Hour": 198,
+      "Displays": 50,
+      "Total_flow_min": 1364.8442159287295,
+      "Mean_flow_min": 27.296884318574588,
+      "Week": 2.6466666666666665
+    },
+    {
+      "Hour": 199,
+      "Displays": 48,
+      "Total_flow_min": 1306.9852691423803,
+      "Mean_flow_min": 27.228859773799588,
+      "Week": 2.66
+    },
+    {
+      "Hour": 200,
+      "Displays": 48,
+      "Total_flow_min": 1306.458701058742,
+      "Mean_flow_min": 27.217889605390457,
+      "Week": 2.6733333333333333
+    },
+    {
+      "Hour": 201,
+      "Displays": 48,
+      "Total_flow_min": 1317.1107624951512,
+      "Mean_flow_min": 27.439807551982316,
+      "Week": 2.6866666666666665
+    },
+    {
+      "Hour": 202,
+      "Displays": 50,
+      "Total_flow_min": 1360.9329454598158,
+      "Mean_flow_min": 27.218658909196314,
+      "Week": 2.7
+    },
+    {
+      "Hour": 203,
+      "Displays": 38,
+      "Total_flow_min": 1310.8162993810874,
+      "Mean_flow_min": 34.495165773186514,
+      "Week": 2.7133333333333334
+    },
+    {
+      "Hour": 204,
+      "Displays": 55,
+      "Total_flow_min": 1731.9457318937566,
+      "Mean_flow_min": 31.489922398068302,
+      "Week": 2.7266666666666666
+    },
+    {
+      "Hour": 205,
+      "Displays": 48,
+      "Total_flow_min": 1304.135215589551,
+      "Mean_flow_min": 27.16948365811565,
+      "Week": 2.74
+    },
+    {
+      "Hour": 206,
+      "Displays": 49,
+      "Total_flow_min": 1321.8825770520887,
+      "Mean_flow_min": 26.977195450042625,
+      "Week": 2.7533333333333334
+    },
+    {
+      "Hour": 207,
+      "Displays": 49,
+      "Total_flow_min": 1349.1954381706016,
+      "Mean_flow_min": 27.53460077899187,
+      "Week": 2.7666666666666666
+    },
+    {
+      "Hour": 208,
+      "Displays": 49,
+      "Total_flow_min": 1339.1206961376738,
+      "Mean_flow_min": 27.328993798728035,
+      "Week": 2.78
+    },
+    {
+      "Hour": 209,
+      "Displays": 34,
+      "Total_flow_min": 1039.2202088985177,
+      "Mean_flow_min": 30.56530026172111,
+      "Week": 2.7933333333333334
+    },
+    {
+      "Hour": 210,
+      "Displays": 54,
+      "Total_flow_min": 2269.5633265181864,
+      "Mean_flow_min": 42.028950491077524,
+      "Week": 2.8066666666666666
+    },
+    {
+      "Hour": 211,
+      "Displays": 53,
+      "Total_flow_min": 1888.8315086740877,
+      "Mean_flow_min": 35.63833035234128,
+      "Week": 2.82
+    },
+    {
+      "Hour": 212,
+      "Displays": 48,
+      "Total_flow_min": 1427.1150411870003,
+      "Mean_flow_min": 29.731563358062505,
+      "Week": 2.8333333333333335
+    },
+    {
+      "Hour": 213,
+      "Displays": 38,
+      "Total_flow_min": 1411.8868447888053,
+      "Mean_flow_min": 37.15491696812646,
+      "Week": 2.8466666666666667
+    },
+    {
+      "Hour": 214,
+      "Displays": 53,
+      "Total_flow_min": 2134.48656084327,
+      "Mean_flow_min": 40.27333133666547,
+      "Week": 2.86
+    },
+    {
+      "Hour": 215,
+      "Displays": 47,
+      "Total_flow_min": 1605.4761219094949,
+      "Mean_flow_min": 34.159066423606276,
+      "Week": 2.8733333333333335
+    },
+    {
+      "Hour": 216,
+      "Displays": 9,
+      "Total_flow_min": 348.7840174052362,
+      "Mean_flow_min": 38.753779711692914,
+      "Week": 2.8866666666666667
+    },
+    {
+      "Hour": 217,
+      "Displays": 32,
+      "Total_flow_min": 3249.448417784901,
+      "Mean_flow_min": 101.54526305577815,
+      "Week": 2.9
+    },
+    {
+      "Hour": 218,
+      "Displays": 58,
+      "Total_flow_min": 5782.883653739814,
+      "Mean_flow_min": 99.70489058172093,
+      "Week": 2.9133333333333336
+    },
+    {
+      "Hour": 219,
+      "Displays": 55,
+      "Total_flow_min": 4960.201762598105,
+      "Mean_flow_min": 90.18548659269283,
+      "Week": 2.9266666666666667
+    },
+    {
+      "Hour": 220,
+      "Displays": 55,
+      "Total_flow_min": 4424.904731891721,
+      "Mean_flow_min": 80.4528133071222,
+      "Week": 2.94
+    },
+    {
+      "Hour": 221,
+      "Displays": 56,
+      "Total_flow_min": 3756.235648161579,
+      "Mean_flow_min": 67.0756365743139,
+      "Week": 2.953333333333333
+    },
+    {
+      "Hour": 222,
+      "Displays": 55,
+      "Total_flow_min": 3108.0727398399363,
+      "Mean_flow_min": 56.5104134516352,
+      "Week": 2.966666666666667
+    },
+    {
+      "Hour": 223,
+      "Displays": 29,
+      "Total_flow_min": 1465.6924552371893,
+      "Mean_flow_min": 50.54111914610998,
+      "Week": 2.98
+    },
+    {
+      "Hour": 224,
+      "Displays": 48,
+      "Total_flow_min": 3776.299813679379,
+      "Mean_flow_min": 78.67291278498706,
+      "Week": 2.993333333333333
+    },
+    {
+      "Hour": 225,
+      "Displays": 56,
+      "Total_flow_min": 3992.7309849031117,
+      "Mean_flow_min": 71.29876758755556,
+      "Week": 3.006666666666667
+    },
+    {
+      "Hour": 226,
+      "Displays": 57,
+      "Total_flow_min": 3554.013021151306,
+      "Mean_flow_min": 62.35110563423344,
+      "Week": 3.02
+    },
+    {
+      "Hour": 227,
+      "Displays": 56,
+      "Total_flow_min": 3059.288922864711,
+      "Mean_flow_min": 54.63015933686984,
+      "Week": 3.033333333333333
+    },
+    {
+      "Hour": 228,
+      "Displays": 56,
+      "Total_flow_min": 2631.398514427666,
+      "Mean_flow_min": 46.98925918620832,
+      "Week": 3.046666666666667
+    },
+    {
+      "Hour": 229,
+      "Displays": 55,
+      "Total_flow_min": 2135.408436101239,
+      "Mean_flow_min": 38.82560792911344,
+      "Week": 3.06
+    },
+    {
+      "Hour": 230,
+      "Displays": 54,
+      "Total_flow_min": 1723.0592323752899,
+      "Mean_flow_min": 31.908504303246108,
+      "Week": 3.0733333333333333
+    },
+    {
+      "Hour": 231,
+      "Displays": 46,
+      "Total_flow_min": 1316.0808734117782,
+      "Mean_flow_min": 28.610453769821266,
+      "Week": 3.0866666666666664
+    },
+    {
+      "Hour": 232,
+      "Displays": 48,
+      "Total_flow_min": 1377.3815836822287,
+      "Mean_flow_min": 28.69544966004643,
+      "Week": 3.1
+    },
+    {
+      "Hour": 233,
+      "Displays": 48,
+      "Total_flow_min": 1374.9700614662686,
+      "Mean_flow_min": 28.645209613880596,
+      "Week": 3.1133333333333333
+    },
+    {
+      "Hour": 234,
+      "Displays": 47,
+      "Total_flow_min": 1338.4855478864556,
+      "Mean_flow_min": 28.47841591247778,
+      "Week": 3.1266666666666665
+    },
+    {
+      "Hour": 235,
+      "Displays": 46,
+      "Total_flow_min": 1298.2425676240857,
+      "Mean_flow_min": 28.222664513567082,
+      "Week": 3.14
+    },
+    {
+      "Hour": 236,
+      "Displays": 48,
+      "Total_flow_min": 1385.1531925928102,
+      "Mean_flow_min": 28.85735817901688,
+      "Week": 3.1533333333333333
+    },
+    {
+      "Hour": 237,
+      "Displays": 47,
+      "Total_flow_min": 1386.986062434462,
+      "Mean_flow_min": 29.51034175392472,
+      "Week": 3.1666666666666665
+    },
+    {
+      "Hour": 238,
+      "Displays": 50,
+      "Total_flow_min": 1470.0412909109252,
+      "Mean_flow_min": 29.400825818218504,
+      "Week": 3.18
+    },
+    {
+      "Hour": 239,
+      "Displays": 48,
+      "Total_flow_min": 1418.9231765125078,
+      "Mean_flow_min": 29.560899510677245,
+      "Week": 3.1933333333333334
+    },
+    {
+      "Hour": 240,
+      "Displays": 50,
+      "Total_flow_min": 1413.2227661595643,
+      "Mean_flow_min": 28.264455323191285,
+      "Week": 3.2066666666666666
+    },
+    {
+      "Hour": 241,
+      "Displays": 46,
+      "Total_flow_min": 1250.452774218353,
+      "Mean_flow_min": 27.18375596126854,
+      "Week": 3.22
+    },
+    {
+      "Hour": 242,
+      "Displays": 49,
+      "Total_flow_min": 1312.205029220393,
+      "Mean_flow_min": 26.779694473885574,
+      "Week": 3.2333333333333334
+    },
+    {
+      "Hour": 243,
+      "Displays": 50,
+      "Total_flow_min": 1359.599149056834,
+      "Mean_flow_min": 27.19198298113668,
+      "Week": 3.2466666666666666
+    },
+    {
+      "Hour": 244,
+      "Displays": 47,
+      "Total_flow_min": 1305.2510840296234,
+      "Mean_flow_min": 27.771299660204754,
+      "Week": 3.26
+    },
+    {
+      "Hour": 245,
+      "Displays": 48,
+      "Total_flow_min": 1343.780345378993,
+      "Mean_flow_min": 27.995423862062353,
+      "Week": 3.2733333333333334
+    },
+    {
+      "Hour": 246,
+      "Displays": 44,
+      "Total_flow_min": 1238.8537721056127,
+      "Mean_flow_min": 28.155767547854836,
+      "Week": 3.2866666666666666
+    },
+    {
+      "Hour": 247,
+      "Displays": 32,
+      "Total_flow_min": 1130.7414544670319,
+      "Mean_flow_min": 35.335670452094746,
+      "Week": 3.3
+    },
+    {
+      "Hour": 248,
+      "Displays": 55,
+      "Total_flow_min": 2083.134752849925,
+      "Mean_flow_min": 37.87517732454409,
+      "Week": 3.3133333333333335
+    },
+    {
+      "Hour": 249,
+      "Displays": 39,
+      "Total_flow_min": 1344.8357685313567,
+      "Mean_flow_min": 34.48296842388094,
+      "Week": 3.3266666666666667
+    },
+    {
+      "Hour": 250,
+      "Displays": 55,
+      "Total_flow_min": 2421.0188437229626,
+      "Mean_flow_min": 44.01852443132659,
+      "Week": 3.34
+    },
+    {
+      "Hour": 251,
+      "Displays": 55,
+      "Total_flow_min": 1850.0146341052423,
+      "Mean_flow_min": 33.6366297110044,
+      "Week": 3.3533333333333335
+    },
+    {
+      "Hour": 252,
+      "Displays": 46,
+      "Total_flow_min": 1248.2839940432714,
+      "Mean_flow_min": 27.136608566158074,
+      "Week": 3.3666666666666667
+    },
+    {
+      "Hour": 253,
+      "Displays": 41,
+      "Total_flow_min": 1154.6104398229727,
+      "Mean_flow_min": 28.1612302395847,
+      "Week": 3.38
+    },
+    {
+      "Hour": 254,
+      "Displays": 53,
+      "Total_flow_min": 1974.9135247416525,
+      "Mean_flow_min": 37.26251933474816,
+      "Week": 3.3933333333333335
+    },
+    {
+      "Hour": 255,
+      "Displays": 53,
+      "Total_flow_min": 1573.0111650801664,
+      "Mean_flow_min": 29.6794559449088,
+      "Week": 3.4066666666666667
+    },
+    {
+      "Hour": 256,
+      "Displays": 48,
+      "Total_flow_min": 1327.2590393651335,
+      "Mean_flow_min": 27.651229986773615,
+      "Week": 3.42
+    },
+    {
+      "Hour": 257,
+      "Displays": 49,
+      "Total_flow_min": 1336.294703843527,
+      "Mean_flow_min": 27.271320486602594,
+      "Week": 3.433333333333333
+    },
+    {
+      "Hour": 258,
+      "Displays": 49,
+      "Total_flow_min": 1351.1583416293179,
+      "Mean_flow_min": 27.574660033251384,
+      "Week": 3.4466666666666668
+    },
+    {
+      "Hour": 259,
+      "Displays": 48,
+      "Total_flow_min": 1298.0299856344172,
+      "Mean_flow_min": 27.042291367383694,
+      "Week": 3.46
+    },
+    {
+      "Hour": 260,
+      "Displays": 49,
+      "Total_flow_min": 1338.9924328163322,
+      "Mean_flow_min": 27.32637617992515,
+      "Week": 3.473333333333333
+    },
+    {
+      "Hour": 261,
+      "Displays": 49,
+      "Total_flow_min": 1332.5363464083675,
+      "Mean_flow_min": 27.19461931445648,
+      "Week": 3.486666666666667
+    },
+    {
+      "Hour": 262,
+      "Displays": 47,
+      "Total_flow_min": 1277.1652892464303,
+      "Mean_flow_min": 27.173729558434687,
+      "Week": 3.5
+    },
+    {
+      "Hour": 263,
+      "Displays": 48,
+      "Total_flow_min": 1300.4911951595786,
+      "Mean_flow_min": 27.093566565824556,
+      "Week": 3.513333333333333
+    },
+    {
+      "Hour": 264,
+      "Displays": 46,
+      "Total_flow_min": 1268.6880627918433,
+      "Mean_flow_min": 27.58017527808355,
+      "Week": 3.526666666666667
+    },
+    {
+      "Hour": 265,
+      "Displays": 49,
+      "Total_flow_min": 1339.3844124211716,
+      "Mean_flow_min": 27.33437576369738,
+      "Week": 3.54
+    },
+    {
+      "Hour": 266,
+      "Displays": 50,
+      "Total_flow_min": 1369.813061875491,
+      "Mean_flow_min": 27.39626123750982,
+      "Week": 3.5533333333333332
+    },
+    {
+      "Hour": 267,
+      "Displays": 50,
+      "Total_flow_min": 1368.0532489617983,
+      "Mean_flow_min": 27.361064979235966,
+      "Week": 3.566666666666667
+    },
+    {
+      "Hour": 268,
+      "Displays": 48,
+      "Total_flow_min": 1326.536204872893,
+      "Mean_flow_min": 27.636170934851936,
+      "Week": 3.58
+    },
+    {
+      "Hour": 269,
+      "Displays": 49,
+      "Total_flow_min": 1325.5432421237892,
+      "Mean_flow_min": 27.051902900485494,
+      "Week": 3.5933333333333333
+    },
+    {
+      "Hour": 270,
+      "Displays": 47,
+      "Total_flow_min": 1317.6189255738243,
+      "Mean_flow_min": 28.034445224974984,
+      "Week": 3.6066666666666665
+    },
+    {
+      "Hour": 271,
+      "Displays": 48,
+      "Total_flow_min": 1336.982082791801,
+      "Mean_flow_min": 27.853793391495856,
+      "Week": 3.62
+    },
+    {
+      "Hour": 272,
+      "Displays": 49,
+      "Total_flow_min": 1377.4227031351693,
+      "Mean_flow_min": 28.11066741092182,
+      "Week": 3.6333333333333333
+    },
+    {
+      "Hour": 273,
+      "Displays": 45,
+      "Total_flow_min": 1242.5632500737627,
+      "Mean_flow_min": 27.612516668305837,
+      "Week": 3.6466666666666665
+    },
+    {
+      "Hour": 274,
+      "Displays": 51,
+      "Total_flow_min": 1376.7453013969389,
+      "Mean_flow_min": 26.9950059097439,
+      "Week": 3.66
+    },
+    {
+      "Hour": 275,
+      "Displays": 49,
+      "Total_flow_min": 1331.9546465160054,
+      "Mean_flow_min": 27.182747888081742,
+      "Week": 3.6733333333333333
+    },
+    {
+      "Hour": 276,
+      "Displays": 47,
+      "Total_flow_min": 1298.8108902121462,
+      "Mean_flow_min": 27.6342742598329,
+      "Week": 3.6866666666666665
+    },
+    {
+      "Hour": 277,
+      "Displays": 51,
+      "Total_flow_min": 1386.3802583179458,
+      "Mean_flow_min": 27.183926633685214,
+      "Week": 3.7
+    },
+    {
+      "Hour": 278,
+      "Displays": 50,
+      "Total_flow_min": 1365.0699713793001,
+      "Mean_flow_min": 27.301399427586002,
+      "Week": 3.7133333333333334
+    },
+    {
+      "Hour": 279,
+      "Displays": 48,
+      "Total_flow_min": 1281.3729880603203,
+      "Mean_flow_min": 26.695270584590006,
+      "Week": 3.7266666666666666
+    },
+    {
+      "Hour": 280,
+      "Displays": 47,
+      "Total_flow_min": 1295.0230539772201,
+      "Mean_flow_min": 27.553681999515323,
+      "Week": 3.74
+    },
+    {
+      "Hour": 281,
+      "Displays": 46,
+      "Total_flow_min": 1276.1030796436394,
+      "Mean_flow_min": 27.741371296600857,
+      "Week": 3.7533333333333334
+    },
+    {
+      "Hour": 282,
+      "Displays": 48,
+      "Total_flow_min": 1320.2786745024714,
+      "Mean_flow_min": 27.505805718801486,
+      "Week": 3.7666666666666666
+    },
+    {
+      "Hour": 283,
+      "Displays": 50,
+      "Total_flow_min": 1365.676255721497,
+      "Mean_flow_min": 27.31352511442994,
+      "Week": 3.78
+    },
+    {
+      "Hour": 284,
+      "Displays": 48,
+      "Total_flow_min": 1292.8937669466104,
+      "Mean_flow_min": 26.935286811387716,
+      "Week": 3.7933333333333334
+    },
+    {
+      "Hour": 285,
+      "Displays": 48,
+      "Total_flow_min": 1307.7765779219335,
+      "Mean_flow_min": 27.245345373373613,
+      "Week": 3.8066666666666666
+    },
+    {
+      "Hour": 286,
+      "Displays": 49,
+      "Total_flow_min": 1338.5886096421127,
+      "Mean_flow_min": 27.31813489065536,
+      "Week": 3.82
+    },
+    {
+      "Hour": 287,
+      "Displays": 49,
+      "Total_flow_min": 1327.9864918340609,
+      "Mean_flow_min": 27.10176513947063,
+      "Week": 3.8333333333333335
+    },
+    {
+      "Hour": 288,
+      "Displays": 47,
+      "Total_flow_min": 1289.761524790447,
+      "Mean_flow_min": 27.441734570009512,
+      "Week": 3.8466666666666667
+    },
+    {
+      "Hour": 289,
+      "Displays": 31,
+      "Total_flow_min": 1088.8358855717925,
+      "Mean_flow_min": 35.12373824425137,
+      "Week": 3.86
+    },
+    {
+      "Hour": 290,
+      "Displays": 56,
+      "Total_flow_min": 2432.826010946599,
+      "Mean_flow_min": 43.44332162404641,
+      "Week": 3.8733333333333335
+    },
+    {
+      "Hour": 291,
+      "Displays": 40,
+      "Total_flow_min": 1367.5386209273238,
+      "Mean_flow_min": 34.1884655231831,
+      "Week": 3.8866666666666667
+    },
+    {
+      "Hour": 292,
+      "Displays": 55,
+      "Total_flow_min": 2099.7782517509986,
+      "Mean_flow_min": 38.1777863954727,
+      "Week": 3.9
+    },
+    {
+      "Hour": 293,
+      "Displays": 53,
+      "Total_flow_min": 1538.9052050273094,
+      "Mean_flow_min": 29.035947264666216,
+      "Week": 3.9133333333333336
+    },
+    {
+      "Hour": 294,
+      "Displays": 37,
+      "Total_flow_min": 1530.9256141747753,
+      "Mean_flow_min": 41.376367950669604,
+      "Week": 3.9266666666666667
+    },
+    {
+      "Hour": 295,
+      "Displays": 52,
+      "Total_flow_min": 1990.2082536798407,
+      "Mean_flow_min": 38.27323564768925,
+      "Week": 3.94
+    },
+    {
+      "Hour": 296,
+      "Displays": 57,
+      "Total_flow_min": 1789.093209936178,
+      "Mean_flow_min": 31.387600174318912,
+      "Week": 3.953333333333333
+    },
+    {
+      "Hour": 297,
+      "Displays": 50,
+      "Total_flow_min": 1362.6611633983523,
+      "Mean_flow_min": 27.253223267967044,
+      "Week": 3.966666666666667
+    },
+    {
+      "Hour": 298,
+      "Displays": 50,
+      "Total_flow_min": 1368.4825183281682,
+      "Mean_flow_min": 27.369650366563363,
+      "Week": 3.98
+    },
+    {
+      "Hour": 299,
+      "Displays": 46,
+      "Total_flow_min": 1256.6654504719593,
+      "Mean_flow_min": 27.318814140694766,
+      "Week": 3.993333333333333
+    },
+    {
+      "Hour": 300,
+      "Displays": 49,
+      "Total_flow_min": 1342.0976014280532,
+      "Mean_flow_min": 27.389746967919454,
+      "Week": 4.006666666666667
+    },
+    {
+      "Hour": 301,
+      "Displays": 47,
+      "Total_flow_min": 1279.4737153216483,
+      "Mean_flow_min": 27.22284500684358,
+      "Week": 4.02
+    },
+    {
+      "Hour": 302,
+      "Displays": 48,
+      "Total_flow_min": 1288.6849643611274,
+      "Mean_flow_min": 26.847603424190154,
+      "Week": 4.033333333333333
+    },
+    {
+      "Hour": 303,
+      "Displays": 49,
+      "Total_flow_min": 1361.0281512954643,
+      "Mean_flow_min": 27.7760847203156,
+      "Week": 4.046666666666667
+    },
+    {
+      "Hour": 304,
+      "Displays": 48,
+      "Total_flow_min": 1359.1952518146936,
+      "Mean_flow_min": 28.31656774613945,
+      "Week": 4.06
+    },
+    {
+      "Hour": 305,
+      "Displays": 51,
+      "Total_flow_min": 1391.4869338023968,
+      "Mean_flow_min": 27.284057525537193,
+      "Week": 4.073333333333333
+    },
+    {
+      "Hour": 306,
+      "Displays": 49,
+      "Total_flow_min": 1328.359365279568,
+      "Mean_flow_min": 27.109374801623837,
+      "Week": 4.086666666666667
+    },
+    {
+      "Hour": 307,
+      "Displays": 49,
+      "Total_flow_min": 1333.4415837853703,
+      "Mean_flow_min": 27.21309354664021,
+      "Week": 4.1
+    },
+    {
+      "Hour": 308,
+      "Displays": 48,
+      "Total_flow_min": 1334.5586414531133,
+      "Mean_flow_min": 27.803305030273194,
+      "Week": 4.113333333333333
+    },
+    {
+      "Hour": 309,
+      "Displays": 50,
+      "Total_flow_min": 1416.566301636689,
+      "Mean_flow_min": 28.33132603273378,
+      "Week": 4.126666666666667
+    },
+    {
+      "Hour": 310,
+      "Displays": 48,
+      "Total_flow_min": 1363.3609455062506,
+      "Mean_flow_min": 28.40335303138022,
+      "Week": 4.14
+    },
+    {
+      "Hour": 311,
+      "Displays": 46,
+      "Total_flow_min": 1325.3314173387043,
+      "Mean_flow_min": 28.811552550841398,
+      "Week": 4.153333333333333
+    },
+    {
+      "Hour": 312,
+      "Displays": 48,
+      "Total_flow_min": 1364.3955140049438,
+      "Mean_flow_min": 28.424906541769662,
+      "Week": 4.166666666666667
+    },
+    {
+      "Hour": 313,
+      "Displays": 47,
+      "Total_flow_min": 1342.5809549792502,
+      "Mean_flow_min": 28.565552233601068,
+      "Week": 4.18
+    },
+    {
+      "Hour": 314,
+      "Displays": 49,
+      "Total_flow_min": 1395.475495906896,
+      "Mean_flow_min": 28.47909175320196,
+      "Week": 4.193333333333333
+    },
+    {
+      "Hour": 315,
+      "Displays": 51,
+      "Total_flow_min": 1446.845984956748,
+      "Mean_flow_min": 28.36952911679898,
+      "Week": 4.206666666666667
+    },
+    {
+      "Hour": 316,
+      "Displays": 48,
+      "Total_flow_min": 1360.3944464261149,
+      "Mean_flow_min": 28.341550967210726,
+      "Week": 4.22
+    },
+    {
+      "Hour": 317,
+      "Displays": 51,
+      "Total_flow_min": 1432.1028644528958,
+      "Mean_flow_min": 28.0804483226058,
+      "Week": 4.233333333333333
+    },
+    {
+      "Hour": 318,
+      "Displays": 50,
+      "Total_flow_min": 1431.8824729798653,
+      "Mean_flow_min": 28.637649459597306,
+      "Week": 4.246666666666667
+    },
+    {
+      "Hour": 319,
+      "Displays": 48,
+      "Total_flow_min": 1364.660897690406,
+      "Mean_flow_min": 28.430435368550125,
+      "Week": 4.26
+    },
+    {
+      "Hour": 320,
+      "Displays": 50,
+      "Total_flow_min": 1367.0973093901957,
+      "Mean_flow_min": 27.341946187803913,
+      "Week": 4.273333333333333
+    },
+    {
+      "Hour": 321,
+      "Displays": 48,
+      "Total_flow_min": 1318.1914964826503,
+      "Mean_flow_min": 27.46232284338855,
+      "Week": 4.286666666666667
+    },
+    {
+      "Hour": 322,
+      "Displays": 51,
+      "Total_flow_min": 1407.792072348457,
+      "Mean_flow_min": 27.60376612447955,
+      "Week": 4.3
+    },
+    {
+      "Hour": 323,
+      "Displays": 46,
+      "Total_flow_min": 1310.7970632174508,
+      "Mean_flow_min": 28.495588330814147,
+      "Week": 4.3133333333333335
+    },
+    {
+      "Hour": 324,
+      "Displays": 49,
+      "Total_flow_min": 1321.7721858640252,
+      "Mean_flow_min": 26.974942568653574,
+      "Week": 4.326666666666667
+    },
+    {
+      "Hour": 325,
+      "Displays": 49,
+      "Total_flow_min": 1362.870229506305,
+      "Mean_flow_min": 27.813678153189898,
+      "Week": 4.34
+    },
+    {
+      "Hour": 326,
+      "Displays": 48,
+      "Total_flow_min": 1310.4408317489979,
+      "Mean_flow_min": 27.300850661437455,
+      "Week": 4.3533333333333335
+    },
+    {
+      "Hour": 327,
+      "Displays": 49,
+      "Total_flow_min": 1332.4396963279614,
+      "Mean_flow_min": 27.192646863835947,
+      "Week": 4.366666666666666
+    },
+    {
+      "Hour": 328,
+      "Displays": 47,
+      "Total_flow_min": 1274.2683429860263,
+      "Mean_flow_min": 27.112092403958005,
+      "Week": 4.38
+    },
+    {
+      "Hour": 329,
+      "Displays": 28,
+      "Total_flow_min": 1115.9784545082473,
+      "Mean_flow_min": 39.856373375294545,
+      "Week": 4.3933333333333335
+    },
+    {
+      "Hour": 330,
+      "Displays": 48,
+      "Total_flow_min": 2543.225980049516,
+      "Mean_flow_min": 52.98387458436491,
+      "Week": 4.406666666666666
+    },
+    {
+      "Hour": 331,
+      "Displays": 58,
+      "Total_flow_min": 2457.6594378876835,
+      "Mean_flow_min": 42.3734385842704,
+      "Week": 4.42
+    },
+    {
+      "Hour": 332,
+      "Displays": 54,
+      "Total_flow_min": 1607.9947133306014,
+      "Mean_flow_min": 29.777679876492616,
+      "Week": 4.433333333333334
+    },
+    {
+      "Hour": 333,
+      "Displays": 51,
+      "Total_flow_min": 1385.1811632234494,
+      "Mean_flow_min": 27.160414965165675,
+      "Week": 4.446666666666666
+    },
+    {
+      "Hour": 334,
+      "Displays": 32,
+      "Total_flow_min": 1066.10959921205,
+      "Mean_flow_min": 33.31592497537656,
+      "Week": 4.46
+    },
+    {
+      "Hour": 335,
+      "Displays": 45,
+      "Total_flow_min": 1893.5593898558327,
+      "Mean_flow_min": 42.07909755235184,
+      "Week": 4.473333333333334
+    },
+    {
+      "Hour": 336,
+      "Displays": 53,
+      "Total_flow_min": 1793.0420259156308,
+      "Mean_flow_min": 33.83098162104964,
+      "Week": 4.486666666666666
+    },
+    {
+      "Hour": 337,
+      "Displays": 51,
+      "Total_flow_min": 1427.4992631937057,
+      "Mean_flow_min": 27.990181631249133,
+      "Week": 4.5
+    },
+    {
+      "Hour": 338,
+      "Displays": 49,
+      "Total_flow_min": 1325.2865888601264,
+      "Mean_flow_min": 27.04666507877809,
+      "Week": 4.513333333333334
+    },
+    {
+      "Hour": 339,
+      "Displays": 49,
+      "Total_flow_min": 1321.720824670709,
+      "Mean_flow_min": 26.973894381034874,
+      "Week": 4.526666666666666
+    },
+    {
+      "Hour": 340,
+      "Displays": 46,
+      "Total_flow_min": 1257.963422588266,
+      "Mean_flow_min": 27.34703092583187,
+      "Week": 4.54
+    },
+    {
+      "Hour": 341,
+      "Displays": 48,
+      "Total_flow_min": 1293.7159666893567,
+      "Mean_flow_min": 26.952415972694933,
+      "Week": 4.553333333333334
+    },
+    {
+      "Hour": 342,
+      "Displays": 48,
+      "Total_flow_min": 1331.8538712333684,
+      "Mean_flow_min": 27.746955650695174,
+      "Week": 4.566666666666666
+    },
+    {
+      "Hour": 343,
+      "Displays": 48,
+      "Total_flow_min": 1367.0577685345452,
+      "Mean_flow_min": 28.480370177803024,
+      "Week": 4.58
+    },
+    {
+      "Hour": 344,
+      "Displays": 49,
+      "Total_flow_min": 1360.8105275335838,
+      "Mean_flow_min": 27.77164341905273,
+      "Week": 4.593333333333334
+    },
+    {
+      "Hour": 345,
+      "Displays": 43,
+      "Total_flow_min": 1437.0202036295777,
+      "Mean_flow_min": 33.419074503013434,
+      "Week": 4.6066666666666665
+    },
+    {
+      "Hour": 346,
+      "Displays": 53,
+      "Total_flow_min": 1568.4436204340234,
+      "Mean_flow_min": 29.593275857245725,
+      "Week": 4.62
+    },
+    {
+      "Hour": 347,
+      "Displays": 23,
+      "Total_flow_min": 666.7717894814014,
+      "Mean_flow_min": 28.99007780353919,
+      "Week": 4.633333333333334
+    },
+    {
+      "Hour": 348,
+      "Displays": 35,
+      "Total_flow_min": 2704.385979163206,
+      "Mean_flow_min": 77.26817083323445,
+      "Week": 4.6466666666666665
+    },
+    {
+      "Hour": 349,
+      "Displays": 55,
+      "Total_flow_min": 3901.7137385898245,
+      "Mean_flow_min": 70.94024979254226,
+      "Week": 4.66
+    },
+    {
+      "Hour": 350,
+      "Displays": 56,
+      "Total_flow_min": 3431.8719154309183,
+      "Mean_flow_min": 61.2834270612664,
+      "Week": 4.673333333333333
+    },
+    {
+      "Hour": 351,
+      "Displays": 57,
+      "Total_flow_min": 2907.8434914396457,
+      "Mean_flow_min": 51.01479809543238,
+      "Week": 4.6866666666666665
+    },
+    {
+      "Hour": 352,
+      "Displays": 57,
+      "Total_flow_min": 2247.9023757487375,
+      "Mean_flow_min": 39.43688378506557,
+      "Week": 4.7
+    },
+    {
+      "Hour": 353,
+      "Displays": 56,
+      "Total_flow_min": 1749.6913443146368,
+      "Mean_flow_min": 31.2444882913328,
+      "Week": 4.713333333333333
+    },
+    {
+      "Hour": 354,
+      "Displays": 52,
+      "Total_flow_min": 1408.0091897181742,
+      "Mean_flow_min": 27.07709980227258,
+      "Week": 4.726666666666667
+    },
+    {
+      "Hour": 355,
+      "Displays": 48,
+      "Total_flow_min": 1331.0650336997533,
+      "Mean_flow_min": 27.730521535411526,
+      "Week": 4.74
+    },
+    {
+      "Hour": 356,
+      "Displays": 50,
+      "Total_flow_min": 1347.1638656679681,
+      "Mean_flow_min": 26.943277313359363,
+      "Week": 4.753333333333333
+    },
+    {
+      "Hour": 357,
+      "Displays": 49,
+      "Total_flow_min": 1342.629143999835,
+      "Mean_flow_min": 27.400594775506836,
+      "Week": 4.766666666666667
+    },
+    {
+      "Hour": 358,
+      "Displays": 49,
+      "Total_flow_min": 1340.7831394326606,
+      "Mean_flow_min": 27.36292121291144,
+      "Week": 4.78
+    },
+    {
+      "Hour": 359,
+      "Displays": 48,
+      "Total_flow_min": 1305.9239730930203,
+      "Mean_flow_min": 27.206749439437925,
+      "Week": 4.793333333333333
+    },
+    {
+      "Hour": 360,
+      "Displays": 50,
+      "Total_flow_min": 1367.603897160523,
+      "Mean_flow_min": 27.35207794321046,
+      "Week": 4.806666666666667
+    },
+    {
+      "Hour": 361,
+      "Displays": 49,
+      "Total_flow_min": 1330.4726947475974,
+      "Mean_flow_min": 27.152503974440762,
+      "Week": 4.82
+    },
+    {
+      "Hour": 362,
+      "Displays": 50,
+      "Total_flow_min": 1348.9695516382963,
+      "Mean_flow_min": 26.979391032765925,
+      "Week": 4.833333333333333
+    },
+    {
+      "Hour": 363,
+      "Displays": 45,
+      "Total_flow_min": 1294.6085984054298,
+      "Mean_flow_min": 28.76907996456511,
+      "Week": 4.846666666666667
+    },
+    {
+      "Hour": 364,
+      "Displays": 51,
+      "Total_flow_min": 1435.77968246827,
+      "Mean_flow_min": 28.152542793495492,
+      "Week": 4.86
+    },
+    {
+      "Hour": 365,
+      "Displays": 47,
+      "Total_flow_min": 1265.5118665210323,
+      "Mean_flow_min": 26.925784394064518,
+      "Week": 4.873333333333333
+    },
+    {
+      "Hour": 366,
+      "Displays": 48,
+      "Total_flow_min": 1309.940551792166,
+      "Mean_flow_min": 27.29042816233679,
+      "Week": 4.886666666666667
+    },
+    {
+      "Hour": 367,
+      "Displays": 48,
+      "Total_flow_min": 1307.1217220054095,
+      "Mean_flow_min": 27.231702541779367,
+      "Week": 4.9
+    },
+    {
+      "Hour": 368,
+      "Displays": 50,
+      "Total_flow_min": 1367.4504851102322,
+      "Mean_flow_min": 27.349009702204643,
+      "Week": 4.913333333333333
+    },
+    {
+      "Hour": 369,
+      "Displays": 31,
+      "Total_flow_min": 1330.7203768854488,
+      "Mean_flow_min": 42.92646377049835,
+      "Week": 4.926666666666667
+    },
+    {
+      "Hour": 370,
+      "Displays": 55,
+      "Total_flow_min": 2300.4994691137726,
+      "Mean_flow_min": 41.827263074795866,
+      "Week": 4.94
+    },
+    {
+      "Hour": 371,
+      "Displays": 58,
+      "Total_flow_min": 1865.3045118132395,
+      "Mean_flow_min": 32.16042261746965,
+      "Week": 4.953333333333333
+    },
+    {
+      "Hour": 372,
+      "Displays": 49,
+      "Total_flow_min": 1355.5279975575577,
+      "Mean_flow_min": 27.663836684848118,
+      "Week": 4.966666666666667
+    },
+    {
+      "Hour": 373,
+      "Displays": 48,
+      "Total_flow_min": 1304.5331412229064,
+      "Mean_flow_min": 27.177773775477217,
+      "Week": 4.98
+    },
+    {
+      "Hour": 374,
+      "Displays": 41,
+      "Total_flow_min": 1164.1339821947074,
+      "Mean_flow_min": 28.393511760846522,
+      "Week": 4.993333333333333
+    },
+    {
+      "Hour": 375,
+      "Displays": 50,
+      "Total_flow_min": 1941.4977181556933,
+      "Mean_flow_min": 38.82995436311386,
+      "Week": 5.006666666666667
+    },
+    {
+      "Hour": 376,
+      "Displays": 49,
+      "Total_flow_min": 1480.4433459537468,
+      "Mean_flow_min": 30.21312950926014,
+      "Week": 5.02
+    },
+    {
+      "Hour": 377,
+      "Displays": 49,
+      "Total_flow_min": 1344.9954441760892,
+      "Mean_flow_min": 27.448886615838557,
+      "Week": 5.033333333333333
+    },
+    {
+      "Hour": 378,
+      "Displays": 49,
+      "Total_flow_min": 1324.2273145983636,
+      "Mean_flow_min": 27.025047236701297,
+      "Week": 5.046666666666667
+    },
+    {
+      "Hour": 379,
+      "Displays": 41,
+      "Total_flow_min": 1202.2849776145194,
+      "Mean_flow_min": 29.324023844256573,
+      "Week": 5.06
+    },
+    {
+      "Hour": 380,
+      "Displays": 49,
+      "Total_flow_min": 1790.6155973635869,
+      "Mean_flow_min": 36.54317545639973,
+      "Week": 5.073333333333333
+    },
+    {
+      "Hour": 381,
+      "Displays": 51,
+      "Total_flow_min": 1480.3701134090663,
+      "Mean_flow_min": 29.02686496880522,
+      "Week": 5.086666666666667
+    },
+    {
+      "Hour": 382,
+      "Displays": 48,
+      "Total_flow_min": 1321.5180135286282,
+      "Mean_flow_min": 27.53162528184642,
+      "Week": 5.1
+    },
+    {
+      "Hour": 383,
+      "Displays": 49,
+      "Total_flow_min": 1340.2907943338284,
+      "Mean_flow_min": 27.3528733537516,
+      "Week": 5.113333333333333
+    },
+    {
+      "Hour": 384,
+      "Displays": 43,
+      "Total_flow_min": 1229.796286646404,
+      "Mean_flow_min": 28.59991364293963,
+      "Week": 5.126666666666667
+    },
+    {
+      "Hour": 385,
+      "Displays": 47,
+      "Total_flow_min": 1293.3830168184252,
+      "Mean_flow_min": 27.518787591881388,
+      "Week": 5.14
+    },
+    {
+      "Hour": 386,
+      "Displays": 51,
+      "Total_flow_min": 1383.1225721701994,
+      "Mean_flow_min": 27.120050434709793,
+      "Week": 5.153333333333333
+    },
+    {
+      "Hour": 387,
+      "Displays": 47,
+      "Total_flow_min": 1285.9376206803465,
+      "Mean_flow_min": 27.360374908092478,
+      "Week": 5.166666666666667
+    },
+    {
+      "Hour": 388,
+      "Displays": 51,
+      "Total_flow_min": 1375.039595098704,
+      "Mean_flow_min": 26.961560688209882,
+      "Week": 5.18
+    },
+    {
+      "Hour": 389,
+      "Displays": 50,
+      "Total_flow_min": 1358.6109328689852,
+      "Mean_flow_min": 27.1722186573797,
+      "Week": 5.193333333333333
+    },
+    {
+      "Hour": 390,
+      "Displays": 50,
+      "Total_flow_min": 1362.857202070998,
+      "Mean_flow_min": 27.25714404141996,
+      "Week": 5.206666666666667
+    },
+    {
+      "Hour": 391,
+      "Displays": 47,
+      "Total_flow_min": 1268.724272382988,
+      "Mean_flow_min": 26.99413345495719,
+      "Week": 5.22
+    },
+    {
+      "Hour": 392,
+      "Displays": 48,
+      "Total_flow_min": 1309.4274464282787,
+      "Mean_flow_min": 27.279738467255807,
+      "Week": 5.233333333333333
+    },
+    {
+      "Hour": 393,
+      "Displays": 49,
+      "Total_flow_min": 1337.8399306457868,
+      "Mean_flow_min": 27.302855727465037,
+      "Week": 5.246666666666667
+    },
+    {
+      "Hour": 394,
+      "Displays": 50,
+      "Total_flow_min": 1364.5567091760934,
+      "Mean_flow_min": 27.291134183521866,
+      "Week": 5.26
+    },
+    {
+      "Hour": 395,
+      "Displays": 49,
+      "Total_flow_min": 1338.0014943041604,
+      "Mean_flow_min": 27.306152944982866,
+      "Week": 5.273333333333333
+    },
+    {
+      "Hour": 396,
+      "Displays": 49,
+      "Total_flow_min": 1340.4620993725655,
+      "Mean_flow_min": 27.356369374950315,
+      "Week": 5.286666666666667
+    },
+    {
+      "Hour": 397,
+      "Displays": 51,
+      "Total_flow_min": 1388.2669108101475,
+      "Mean_flow_min": 27.220919819806813,
+      "Week": 5.3
+    },
+    {
+      "Hour": 398,
+      "Displays": 48,
+      "Total_flow_min": 1313.6938368513293,
+      "Mean_flow_min": 27.36862160106936,
+      "Week": 5.3133333333333335
+    },
+    {
+      "Hour": 399,
+      "Displays": 50,
+      "Total_flow_min": 1355.5789144214941,
+      "Mean_flow_min": 27.111578288429882,
+      "Week": 5.326666666666667
+    },
+    {
+      "Hour": 400,
+      "Displays": 45,
+      "Total_flow_min": 1232.9419176178928,
+      "Mean_flow_min": 27.398709280397618,
+      "Week": 5.34
+    },
+    {
+      "Hour": 401,
+      "Displays": 50,
+      "Total_flow_min": 1357.9542878421562,
+      "Mean_flow_min": 27.159085756843123,
+      "Week": 5.3533333333333335
+    },
+    {
+      "Hour": 402,
+      "Displays": 49,
+      "Total_flow_min": 1306.5833249565692,
+      "Mean_flow_min": 26.664965815440187,
+      "Week": 5.366666666666666
+    },
+    {
+      "Hour": 403,
+      "Displays": 46,
+      "Total_flow_min": 1259.9125620910859,
+      "Mean_flow_min": 27.38940352371926,
+      "Week": 5.38
+    },
+    {
+      "Hour": 404,
+      "Displays": 48,
+      "Total_flow_min": 1305.4822932831594,
+      "Mean_flow_min": 27.19754777673249,
+      "Week": 5.3933333333333335
+    },
+    {
+      "Hour": 405,
+      "Displays": 49,
+      "Total_flow_min": 1348.6864850301426,
+      "Mean_flow_min": 27.524213980206994,
+      "Week": 5.406666666666666
+    },
+    {
+      "Hour": 406,
+      "Displays": 48,
+      "Total_flow_min": 1290.4696145662674,
+      "Mean_flow_min": 26.884783636797238,
+      "Week": 5.42
+    },
+    {
+      "Hour": 407,
+      "Displays": 48,
+      "Total_flow_min": 1297.5704323120808,
+      "Mean_flow_min": 27.032717339835017,
+      "Week": 5.433333333333334
+    },
+    {
+      "Hour": 408,
+      "Displays": 45,
+      "Total_flow_min": 1243.7384809233915,
+      "Mean_flow_min": 27.638632909408702,
+      "Week": 5.446666666666666
+    },
+    {
+      "Hour": 409,
+      "Displays": 38,
+      "Total_flow_min": 1603.7644363284417,
+      "Mean_flow_min": 42.2043272718011,
+      "Week": 5.46
+    },
+    {
+      "Hour": 410,
+      "Displays": 54,
+      "Total_flow_min": 2116.575970752834,
+      "Mean_flow_min": 39.19585131023767,
+      "Week": 5.473333333333334
+    },
+    {
+      "Hour": 411,
+      "Displays": 56,
+      "Total_flow_min": 1774.915185822043,
+      "Mean_flow_min": 31.69491403253648,
+      "Week": 5.486666666666666
+    },
+    {
+      "Hour": 412,
+      "Displays": 50,
+      "Total_flow_min": 1363.0651010903239,
+      "Mean_flow_min": 27.26130202180648,
+      "Week": 5.5
+    },
+    {
+      "Hour": 413,
+      "Displays": 46,
+      "Total_flow_min": 1270.1442913346618,
+      "Mean_flow_min": 27.611832420318734,
+      "Week": 5.513333333333334
+    },
+    {
+      "Hour": 414,
+      "Displays": 46,
+      "Total_flow_min": 1263.7535970988465,
+      "Mean_flow_min": 27.472904284757533,
+      "Week": 5.526666666666666
+    },
+    {
+      "Hour": 415,
+      "Displays": 41,
+      "Total_flow_min": 1629.4447074678174,
+      "Mean_flow_min": 39.742553840678475,
+      "Week": 5.54
+    },
+    {
+      "Hour": 416,
+      "Displays": 55,
+      "Total_flow_min": 1934.069447013666,
+      "Mean_flow_min": 35.164899036612105,
+      "Week": 5.553333333333334
+    },
+    {
+      "Hour": 417,
+      "Displays": 49,
+      "Total_flow_min": 1382.782277879087,
+      "Mean_flow_min": 28.220046487328304,
+      "Week": 5.566666666666666
+    },
+    {
+      "Hour": 418,
+      "Displays": 50,
+      "Total_flow_min": 1365.2702564663487,
+      "Mean_flow_min": 27.305405129326974,
+      "Week": 5.58
+    },
+    {
+      "Hour": 419,
+      "Displays": 50,
+      "Total_flow_min": 1368.3772517725884,
+      "Mean_flow_min": 27.367545035451766,
+      "Week": 5.593333333333334
+    },
+    {
+      "Hour": 420,
+      "Displays": 48,
+      "Total_flow_min": 1284.8656597844094,
+      "Mean_flow_min": 26.768034578841863,
+      "Week": 5.6066666666666665
+    },
+    {
+      "Hour": 421,
+      "Displays": 50,
+      "Total_flow_min": 1372.4195446952801,
+      "Mean_flow_min": 27.448390893905604,
+      "Week": 5.62
+    },
+    {
+      "Hour": 422,
+      "Displays": 47,
+      "Total_flow_min": 1263.7022747357628,
+      "Mean_flow_min": 26.887282441186443,
+      "Week": 5.633333333333334
+    },
+    {
+      "Hour": 423,
+      "Displays": 38,
+      "Total_flow_min": 1132.6097525292425,
+      "Mean_flow_min": 29.80551980340112,
+      "Week": 5.6466666666666665
+    },
+    {
+      "Hour": 424,
+      "Displays": 50,
+      "Total_flow_min": 1766.0942115207147,
+      "Mean_flow_min": 35.32188423041429,
+      "Week": 5.66
+    },
+    {
+      "Hour": 425,
+      "Displays": 52,
+      "Total_flow_min": 1541.084141577798,
+      "Mean_flow_min": 29.63623349188073,
+      "Week": 5.673333333333333
+    },
+    {
+      "Hour": 426,
+      "Displays": 51,
+      "Total_flow_min": 1387.749847766012,
+      "Mean_flow_min": 27.210781328745334,
+      "Week": 5.6866666666666665
+    },
+    {
+      "Hour": 427,
+      "Displays": 48,
+      "Total_flow_min": 1321.476682316934,
+      "Mean_flow_min": 27.530764214936127,
+      "Week": 5.7
+    },
+    {
+      "Hour": 428,
+      "Displays": 49,
+      "Total_flow_min": 1346.6503257465884,
+      "Mean_flow_min": 27.48265970911405,
+      "Week": 5.713333333333333
+    },
+    {
+      "Hour": 429,
+      "Displays": 47,
+      "Total_flow_min": 1313.8232585619262,
+      "Mean_flow_min": 27.953686352381407,
+      "Week": 5.726666666666667
+    },
+    {
+      "Hour": 430,
+      "Displays": 49,
+      "Total_flow_min": 1364.8619308442937,
+      "Mean_flow_min": 27.8543251192713,
+      "Week": 5.74
+    },
+    {
+      "Hour": 431,
+      "Displays": 51,
+      "Total_flow_min": 1427.0072504144118,
+      "Mean_flow_min": 27.980534321851213,
+      "Week": 5.753333333333333
+    },
+    {
+      "Hour": 432,
+      "Displays": 47,
+      "Total_flow_min": 1318.1071291713522,
+      "Mean_flow_min": 28.044832535560683,
+      "Week": 5.766666666666667
+    },
+    {
+      "Hour": 433,
+      "Displays": 49,
+      "Total_flow_min": 1331.9614865125186,
+      "Mean_flow_min": 27.18288747984732,
+      "Week": 5.78
+    },
+    {
+      "Hour": 434,
+      "Displays": 49,
+      "Total_flow_min": 1339.8687734798004,
+      "Mean_flow_min": 27.344260683261233,
+      "Week": 5.793333333333333
+    },
+    {
+      "Hour": 435,
+      "Displays": 50,
+      "Total_flow_min": 1356.2873899444821,
+      "Mean_flow_min": 27.12574779888964,
+      "Week": 5.806666666666667
+    },
+    {
+      "Hour": 436,
+      "Displays": 47,
+      "Total_flow_min": 1279.0286011923306,
+      "Mean_flow_min": 27.21337449345384,
+      "Week": 5.82
+    },
+    {
+      "Hour": 437,
+      "Displays": 48,
+      "Total_flow_min": 1305.5388998080816,
+      "Mean_flow_min": 27.198727079335033,
+      "Week": 5.833333333333333
+    },
+    {
+      "Hour": 438,
+      "Displays": 49,
+      "Total_flow_min": 1333.3526692635062,
+      "Mean_flow_min": 27.21127896456135,
+      "Week": 5.846666666666667
+    },
+    {
+      "Hour": 439,
+      "Displays": 51,
+      "Total_flow_min": 1384.121006479421,
+      "Mean_flow_min": 27.139627578027866,
+      "Week": 5.86
+    },
+    {
+      "Hour": 440,
+      "Displays": 44,
+      "Total_flow_min": 1205.190684472524,
+      "Mean_flow_min": 27.390697374375545,
+      "Week": 5.873333333333333
+    },
+    {
+      "Hour": 441,
+      "Displays": 50,
+      "Total_flow_min": 1372.6363401410852,
+      "Mean_flow_min": 27.452726802821704,
+      "Week": 5.886666666666667
+    },
+    {
+      "Hour": 442,
+      "Displays": 48,
+      "Total_flow_min": 1321.9285325035744,
+      "Mean_flow_min": 27.540177760491133,
+      "Week": 5.9
+    },
+    {
+      "Hour": 443,
+      "Displays": 44,
+      "Total_flow_min": 1246.4472423991028,
+      "Mean_flow_min": 28.328346418161427,
+      "Week": 5.913333333333333
+    },
+    {
+      "Hour": 444,
+      "Displays": 50,
+      "Total_flow_min": 1742.3691819661617,
+      "Mean_flow_min": 34.84738363932323,
+      "Week": 5.926666666666667
+    },
+    {
+      "Hour": 445,
+      "Displays": 55,
+      "Total_flow_min": 1674.815053568396,
+      "Mean_flow_min": 30.451182792152654,
+      "Week": 5.94
+    },
+    {
+      "Hour": 446,
+      "Displays": 46,
+      "Total_flow_min": 1252.5362722015784,
+      "Mean_flow_min": 27.229049395686488,
+      "Week": 5.953333333333333
+    },
+    {
+      "Hour": 447,
+      "Displays": 50,
+      "Total_flow_min": 1358.8827679981332,
+      "Mean_flow_min": 27.177655359962664,
+      "Week": 5.966666666666667
+    },
+    {
+      "Hour": 448,
+      "Displays": 42,
+      "Total_flow_min": 1175.589910336901,
+      "Mean_flow_min": 27.99023596040241,
+      "Week": 5.98
+    },
+    {
+      "Hour": 449,
+      "Displays": 43,
+      "Total_flow_min": 1849.7450215948047,
+      "Mean_flow_min": 43.01732608360011,
+      "Week": 5.993333333333333
+    },
+    {
+      "Hour": 450,
+      "Displays": 55,
+      "Total_flow_min": 2101.45871699282,
+      "Mean_flow_min": 38.208340308960366,
+      "Week": 6.006666666666667
+    },
+    {
+      "Hour": 451,
+      "Displays": 54,
+      "Total_flow_min": 1667.8066626381772,
+      "Mean_flow_min": 30.885308567373652,
+      "Week": 6.02
+    },
+    {
+      "Hour": 452,
+      "Displays": 48,
+      "Total_flow_min": 1403.1656594712983,
+      "Mean_flow_min": 29.23261790565205,
+      "Week": 6.033333333333333
+    },
+    {
+      "Hour": 453,
+      "Displays": 48,
+      "Total_flow_min": 1436.7989827731362,
+      "Mean_flow_min": 29.933312141107006,
+      "Week": 6.046666666666667
+    },
+    {
+      "Hour": 454,
+      "Displays": 46,
+      "Total_flow_min": 1353.8398995191965,
+      "Mean_flow_min": 29.431302163460792,
+      "Week": 6.06
+    },
+    {
+      "Hour": 455,
+      "Displays": 39,
+      "Total_flow_min": 1354.8836086269002,
+      "Mean_flow_min": 34.7406053494077,
+      "Week": 6.073333333333333
+    },
+    {
+      "Hour": 456,
+      "Displays": 54,
+      "Total_flow_min": 2005.4122826144155,
+      "Mean_flow_min": 37.13726449285954,
+      "Week": 6.086666666666667
+    },
+    {
+      "Hour": 457,
+      "Displays": 51,
+      "Total_flow_min": 1573.3667550958342,
+      "Mean_flow_min": 30.850328531290867,
+      "Week": 6.1
+    },
+    {
+      "Hour": 458,
+      "Displays": 50,
+      "Total_flow_min": 1459.369744338517,
+      "Mean_flow_min": 29.18739488677034,
+      "Week": 6.113333333333333
+    },
+    {
+      "Hour": 459,
+      "Displays": 49,
+      "Total_flow_min": 1462.397070885927,
+      "Mean_flow_min": 29.844838181345448,
+      "Week": 6.126666666666667
+    },
+    {
+      "Hour": 460,
+      "Displays": 50,
+      "Total_flow_min": 1468.0050013378425,
+      "Mean_flow_min": 29.36010002675685,
+      "Week": 6.14
+    },
+    {
+      "Hour": 461,
+      "Displays": 49,
+      "Total_flow_min": 1449.4574239026333,
+      "Mean_flow_min": 29.580763753114965,
+      "Week": 6.153333333333333
+    },
+    {
+      "Hour": 462,
+      "Displays": 48,
+      "Total_flow_min": 1432.1600209305834,
+      "Mean_flow_min": 29.836667102720487,
+      "Week": 6.166666666666667
+    },
+    {
+      "Hour": 463,
+      "Displays": 45,
+      "Total_flow_min": 1376.1747624734635,
+      "Mean_flow_min": 30.58166138829919,
+      "Week": 6.18
+    },
+    {
+      "Hour": 464,
+      "Displays": 48,
+      "Total_flow_min": 1394.4990810232482,
+      "Mean_flow_min": 29.05206418798434,
+      "Week": 6.193333333333333
+    },
+    {
+      "Hour": 465,
+      "Displays": 49,
+      "Total_flow_min": 1422.59691070117,
+      "Mean_flow_min": 29.03259001430959,
+      "Week": 6.206666666666667
+    },
+    {
+      "Hour": 466,
+      "Displays": 50,
+      "Total_flow_min": 1400.4727835602537,
+      "Mean_flow_min": 28.009455671205075,
+      "Week": 6.22
+    },
+    {
+      "Hour": 467,
+      "Displays": 42,
+      "Total_flow_min": 1188.8770049574305,
+      "Mean_flow_min": 28.306595356129296,
+      "Week": 6.233333333333333
+    },
+    {
+      "Hour": 468,
+      "Displays": 46,
+      "Total_flow_min": 1603.8064320758492,
+      "Mean_flow_min": 34.8653572190402,
+      "Week": 6.246666666666667
+    },
+    {
+      "Hour": 469,
+      "Displays": 52,
+      "Total_flow_min": 1548.0125811817343,
+      "Mean_flow_min": 29.769472715033352,
+      "Week": 6.26
+    },
+    {
+      "Hour": 470,
+      "Displays": 47,
+      "Total_flow_min": 1391.9506217827,
+      "Mean_flow_min": 29.615970676227658,
+      "Week": 6.273333333333333
+    },
+    {
+      "Hour": 471,
+      "Displays": 13,
+      "Total_flow_min": 401.417199143325,
+      "Mean_flow_min": 30.878246087948074,
+      "Week": 6.286666666666667
+    },
+    {
+      "Hour": 472,
+      "Displays": 45,
+      "Total_flow_min": 3709.7882974583913,
+      "Mean_flow_min": 82.43973994351981,
+      "Week": 6.3
+    },
+    {
+      "Hour": 473,
+      "Displays": 56,
+      "Total_flow_min": 4280.260919191816,
+      "Mean_flow_min": 76.43323069985387,
+      "Week": 6.3133333333333335
+    },
+    {
+      "Hour": 474,
+      "Displays": 56,
+      "Total_flow_min": 3858.5860404971977,
+      "Mean_flow_min": 68.90332215173568,
+      "Week": 6.326666666666667
+    },
+    {
+      "Hour": 475,
+      "Displays": 56,
+      "Total_flow_min": 3426.5989837741727,
+      "Mean_flow_min": 61.18926756739594,
+      "Week": 6.34
+    },
+    {
+      "Hour": 476,
+      "Displays": 56,
+      "Total_flow_min": 2841.6511675579823,
+      "Mean_flow_min": 50.743770849249685,
+      "Week": 6.3533333333333335
+    },
+    {
+      "Hour": 477,
+      "Displays": 52,
+      "Total_flow_min": 2306.5929565679035,
+      "Mean_flow_min": 44.35755685707507,
+      "Week": 6.366666666666666
+    },
+    {
+      "Hour": 478,
+      "Displays": 56,
+      "Total_flow_min": 2017.679097935557,
+      "Mean_flow_min": 36.02998389170637,
+      "Week": 6.38
+    },
+    {
+      "Hour": 479,
+      "Displays": 49,
+      "Total_flow_min": 1381.8541862901254,
+      "Mean_flow_min": 28.201105842655622,
+      "Week": 6.3933333333333335
+    },
+    {
+      "Hour": 480,
+      "Displays": 50,
+      "Total_flow_min": 1406.7569430944275,
+      "Mean_flow_min": 28.13513886188855,
+      "Week": 6.406666666666666
+    },
+    {
+      "Hour": 481,
+      "Displays": 48,
+      "Total_flow_min": 1362.7423727476707,
+      "Mean_flow_min": 28.39046609890981,
+      "Week": 6.42
+    },
+    {
+      "Hour": 482,
+      "Displays": 47,
+      "Total_flow_min": 1451.481296343911,
+      "Mean_flow_min": 30.882580773274704,
+      "Week": 6.433333333333334
+    },
+    {
+      "Hour": 483,
+      "Displays": 47,
+      "Total_flow_min": 1379.942381695284,
+      "Mean_flow_min": 29.360476206282637,
+      "Week": 6.446666666666666
+    },
+    {
+      "Hour": 484,
+      "Displays": 48,
+      "Total_flow_min": 1410.6837366351535,
+      "Mean_flow_min": 29.389244513232367,
+      "Week": 6.46
+    },
+    {
+      "Hour": 485,
+      "Displays": 48,
+      "Total_flow_min": 1453.758895841158,
+      "Mean_flow_min": 30.286643663357456,
+      "Week": 6.473333333333334
+    },
+    {
+      "Hour": 486,
+      "Displays": 47,
+      "Total_flow_min": 1401.6410381641615,
+      "Mean_flow_min": 29.82214974817365,
+      "Week": 6.486666666666666
+    },
+    {
+      "Hour": 487,
+      "Displays": 50,
+      "Total_flow_min": 1545.654934858183,
+      "Mean_flow_min": 30.913098697163658,
+      "Week": 6.5
+    },
+    {
+      "Hour": 488,
+      "Displays": 42,
+      "Total_flow_min": 1323.3912753840486,
+      "Mean_flow_min": 31.509316080572585,
+      "Week": 6.513333333333334
+    },
+    {
+      "Hour": 489,
+      "Displays": 44,
+      "Total_flow_min": 1936.48998791552,
+      "Mean_flow_min": 44.01113608898909,
+      "Week": 6.526666666666666
+    },
+    {
+      "Hour": 490,
+      "Displays": 57,
+      "Total_flow_min": 1987.475672327739,
+      "Mean_flow_min": 34.86799425136384,
+      "Week": 6.54
+    },
+    {
+      "Hour": 491,
+      "Displays": 50,
+      "Total_flow_min": 1380.2593081509476,
+      "Mean_flow_min": 27.605186163018953,
+      "Week": 6.553333333333334
+    },
+    {
+      "Hour": 492,
+      "Displays": 49,
+      "Total_flow_min": 1362.6579927208077,
+      "Mean_flow_min": 27.809346790220566,
+      "Week": 6.566666666666666
+    },
+    {
+      "Hour": 493,
+      "Displays": 45,
+      "Total_flow_min": 1224.4313389638628,
+      "Mean_flow_min": 27.20958531030806,
+      "Week": 6.58
+    },
+    {
+      "Hour": 494,
+      "Displays": 46,
+      "Total_flow_min": 1283.461226575353,
+      "Mean_flow_min": 27.901331012507676,
+      "Week": 6.593333333333334
+    },
+    {
+      "Hour": 495,
+      "Displays": 39,
+      "Total_flow_min": 1158.6514349459321,
+      "Mean_flow_min": 29.709011152459798,
+      "Week": 6.6066666666666665
+    },
+    {
+      "Hour": 496,
+      "Displays": 48,
+      "Total_flow_min": 1904.1486237219722,
+      "Mean_flow_min": 39.66976299420775,
+      "Week": 6.62
+    },
+    {
+      "Hour": 497,
+      "Displays": 55,
+      "Total_flow_min": 1685.7135311196616,
+      "Mean_flow_min": 30.649336929448392,
+      "Week": 6.633333333333334
+    },
+    {
+      "Hour": 498,
+      "Displays": 50,
+      "Total_flow_min": 1373.0835673499532,
+      "Mean_flow_min": 27.461671346999065,
+      "Week": 6.6466666666666665
+    },
+    {
+      "Hour": 499,
+      "Displays": 50,
+      "Total_flow_min": 1368.6971914585376,
+      "Mean_flow_min": 27.373943829170752,
+      "Week": 6.66
+    },
+    {
+      "Hour": 500,
+      "Displays": 47,
+      "Total_flow_min": 1309.1097399911378,
+      "Mean_flow_min": 27.853398723215697,
+      "Week": 6.673333333333333
+    },
+    {
+      "Hour": 501,
+      "Displays": 48,
+      "Total_flow_min": 1308.8327654106251,
+      "Mean_flow_min": 27.267349279388025,
+      "Week": 6.6866666666666665
+    },
+    {
+      "Hour": 502,
+      "Displays": 48,
+      "Total_flow_min": 1308.5875885052956,
+      "Mean_flow_min": 27.262241427193658,
+      "Week": 6.7
+    },
+    {
+      "Hour": 503,
+      "Displays": 43,
+      "Total_flow_min": 1178.679760991865,
+      "Mean_flow_min": 27.41115723236895,
+      "Week": 6.713333333333333
+    },
+    {
+      "Hour": 504,
+      "Displays": 47,
+      "Total_flow_min": 1292.118961520544,
+      "Mean_flow_min": 27.491892798309447,
+      "Week": 6.726666666666667
+    },
+    {
+      "Hour": 505,
+      "Displays": 46,
+      "Total_flow_min": 1273.3759487058196,
+      "Mean_flow_min": 27.68208584143086,
+      "Week": 6.74
+    },
+    {
+      "Hour": 506,
+      "Displays": 48,
+      "Total_flow_min": 1306.3144183273835,
+      "Mean_flow_min": 27.21488371515382,
+      "Week": 6.753333333333333
+    },
+    {
+      "Hour": 507,
+      "Displays": 48,
+      "Total_flow_min": 1325.4457647255622,
+      "Mean_flow_min": 27.613453431782546,
+      "Week": 6.766666666666667
+    },
+    {
+      "Hour": 508,
+      "Displays": 51,
+      "Total_flow_min": 1374.500937629877,
+      "Mean_flow_min": 26.950998777056412,
+      "Week": 6.78
+    },
+    {
+      "Hour": 509,
+      "Displays": 46,
+      "Total_flow_min": 1255.891487321933,
+      "Mean_flow_min": 27.301988854824632,
+      "Week": 6.793333333333333
+    },
+    {
+      "Hour": 510,
+      "Displays": 46,
+      "Total_flow_min": 1448.1170395690353,
+      "Mean_flow_min": 31.480805208022506,
+      "Week": 6.806666666666667
+    },
+    {
+      "Hour": 511,
+      "Displays": 38,
+      "Total_flow_min": 1531.4486390938177,
+      "Mean_flow_min": 40.3012799761531,
+      "Week": 6.82
+    },
+    {
+      "Hour": 512,
+      "Displays": 41,
+      "Total_flow_min": 2068.360727125146,
+      "Mean_flow_min": 50.44782261280844,
+      "Week": 6.833333333333333
+    },
+    {
+      "Hour": 513,
+      "Displays": 57,
+      "Total_flow_min": 2864.4010656611213,
+      "Mean_flow_min": 50.25265027475651,
+      "Week": 6.846666666666667
+    },
+    {
+      "Hour": 514,
+      "Displays": 56,
+      "Total_flow_min": 2363.9771268967816,
+      "Mean_flow_min": 42.21387726601396,
+      "Week": 6.86
+    },
+    {
+      "Hour": 515,
+      "Displays": 44,
+      "Total_flow_min": 1610.0698815327344,
+      "Mean_flow_min": 36.59249730756215,
+      "Week": 6.873333333333333
+    },
+    {
+      "Hour": 516,
+      "Displays": 49,
+      "Total_flow_min": 1895.0754230539605,
+      "Mean_flow_min": 38.675008633754295,
+      "Week": 6.886666666666667
+    },
+    {
+      "Hour": 517,
+      "Displays": 58,
+      "Total_flow_min": 1811.7433356945694,
+      "Mean_flow_min": 31.23695406369947,
+      "Week": 6.9
+    },
+    {
+      "Hour": 518,
+      "Displays": 50,
+      "Total_flow_min": 1370.4400062711647,
+      "Mean_flow_min": 27.408800125423294,
+      "Week": 6.913333333333333
+    },
+    {
+      "Hour": 519,
+      "Displays": 47,
+      "Total_flow_min": 1293.686222929522,
+      "Mean_flow_min": 27.525238785734512,
+      "Week": 6.926666666666667
+    },
+    {
+      "Hour": 520,
+      "Displays": 46,
+      "Total_flow_min": 1261.2939042356884,
+      "Mean_flow_min": 27.419432700775836,
+      "Week": 6.94
+    },
+    {
+      "Hour": 521,
+      "Displays": 49,
+      "Total_flow_min": 1326.106993041285,
+      "Mean_flow_min": 27.063408021250716,
+      "Week": 6.953333333333333
+    },
+    {
+      "Hour": 522,
+      "Displays": 52,
+      "Total_flow_min": 1403.5053818586894,
+      "Mean_flow_min": 26.9904881126671,
+      "Week": 6.966666666666667
+    },
+    {
+      "Hour": 523,
+      "Displays": 46,
+      "Total_flow_min": 1266.543845902794,
+      "Mean_flow_min": 27.533561867452043,
+      "Week": 6.98
+    },
+    {
+      "Hour": 524,
+      "Displays": 49,
+      "Total_flow_min": 1317.8304388485485,
+      "Mean_flow_min": 26.894498752011195,
+      "Week": 6.993333333333333
+    },
+    {
+      "Hour": 525,
+      "Displays": 50,
+      "Total_flow_min": 1369.0346221949148,
+      "Mean_flow_min": 27.380692443898297,
+      "Week": 7.006666666666667
+    },
+    {
+      "Hour": 526,
+      "Displays": 50,
+      "Total_flow_min": 1358.6174124857494,
+      "Mean_flow_min": 27.172348249714986,
+      "Week": 7.02
+    },
+    {
+      "Hour": 527,
+      "Displays": 50,
+      "Total_flow_min": 1357.977280008432,
+      "Mean_flow_min": 27.15954560016864,
+      "Week": 7.033333333333333
+    },
+    {
+      "Hour": 528,
+      "Displays": 37,
+      "Total_flow_min": 1039.4057400653546,
+      "Mean_flow_min": 28.092047028793367,
+      "Week": 7.046666666666667
+    },
+    {
+      "Hour": 529,
+      "Displays": 46,
+      "Total_flow_min": 2067.178741465701,
+      "Mean_flow_min": 44.93866829273263,
+      "Week": 7.06
+    },
+    {
+      "Hour": 530,
+      "Displays": 57,
+      "Total_flow_min": 2038.0420985679739,
+      "Mean_flow_min": 35.75512453628024,
+      "Week": 7.073333333333333
+    },
+    {
+      "Hour": 531,
+      "Displays": 51,
+      "Total_flow_min": 1473.882190123346,
+      "Mean_flow_min": 28.899650786732273,
+      "Week": 7.086666666666667
+    },
+    {
+      "Hour": 532,
+      "Displays": 48,
+      "Total_flow_min": 1347.7582168180961,
+      "Mean_flow_min": 28.078296183710336,
+      "Week": 7.1
+    },
+    {
+      "Hour": 533,
+      "Displays": 49,
+      "Total_flow_min": 1321.700355240071,
+      "Mean_flow_min": 26.97347663755247,
+      "Week": 7.113333333333333
+    },
+    {
+      "Hour": 534,
+      "Displays": 48,
+      "Total_flow_min": 1322.9669817064496,
+      "Mean_flow_min": 27.561812118884365,
+      "Week": 7.126666666666667
+    },
+    {
+      "Hour": 535,
+      "Displays": 45,
+      "Total_flow_min": 1257.0997890608412,
+      "Mean_flow_min": 27.935550868018694,
+      "Week": 7.14
+    },
+    {
+      "Hour": 536,
+      "Displays": 43,
+      "Total_flow_min": 1664.455543754091,
+      "Mean_flow_min": 38.708268459397466,
+      "Week": 7.153333333333333
+    },
+    {
+      "Hour": 537,
+      "Displays": 54,
+      "Total_flow_min": 1840.303120932847,
+      "Mean_flow_min": 34.07968742468235,
+      "Week": 7.166666666666667
+    },
+    {
+      "Hour": 538,
+      "Displays": 53,
+      "Total_flow_min": 1509.1357632184518,
+      "Mean_flow_min": 28.474259683367013,
+      "Week": 7.18
+    },
+    {
+      "Hour": 539,
+      "Displays": 46,
+      "Total_flow_min": 1248.2143474525074,
+      "Mean_flow_min": 27.135094509837117,
+      "Week": 7.193333333333333
+    },
+    {
+      "Hour": 540,
+      "Displays": 47,
+      "Total_flow_min": 1309.871315050834,
+      "Mean_flow_min": 27.869602447890085,
+      "Week": 7.206666666666667
+    },
+    {
+      "Hour": 541,
+      "Displays": 49,
+      "Total_flow_min": 1322.5905248190827,
+      "Mean_flow_min": 26.99164336365475,
+      "Week": 7.22
+    },
+    {
+      "Hour": 542,
+      "Displays": 33,
+      "Total_flow_min": 987.2278905617059,
+      "Mean_flow_min": 29.915996683688057,
+      "Week": 7.233333333333333
+    },
+    {
+      "Hour": 543,
+      "Displays": 52,
+      "Total_flow_min": 2181.4185828461927,
+      "Mean_flow_min": 41.950357362426786,
+      "Week": 7.246666666666667
+    },
+    {
+      "Hour": 544,
+      "Displays": 57,
+      "Total_flow_min": 1978.647882755009,
+      "Mean_flow_min": 34.71312075008788,
+      "Week": 7.26
+    },
+    {
+      "Hour": 545,
+      "Displays": 50,
+      "Total_flow_min": 1408.1030003179912,
+      "Mean_flow_min": 28.162060006359823,
+      "Week": 7.273333333333333
+    },
+    {
+      "Hour": 546,
+      "Displays": 51,
+      "Total_flow_min": 1392.4778796889732,
+      "Mean_flow_min": 27.30348783703869,
+      "Week": 7.286666666666667
+    },
+    {
+      "Hour": 547,
+      "Displays": 47,
+      "Total_flow_min": 1298.5452374143642,
+      "Mean_flow_min": 27.62862207264605,
+      "Week": 7.3
+    },
+    {
+      "Hour": 548,
+      "Displays": 47,
+      "Total_flow_min": 1298.6407680647462,
+      "Mean_flow_min": 27.630654639675452,
+      "Week": 7.3133333333333335
+    },
+    {
+      "Hour": 549,
+      "Displays": 47,
+      "Total_flow_min": 1296.0283425263115,
+      "Mean_flow_min": 27.575071117581096,
+      "Week": 7.326666666666667
+    },
+    {
+      "Hour": 550,
+      "Displays": 46,
+      "Total_flow_min": 1283.8051471687577,
+      "Mean_flow_min": 27.908807547146907,
+      "Week": 7.34
+    },
+    {
+      "Hour": 551,
+      "Displays": 49,
+      "Total_flow_min": 1523.7292942664862,
+      "Mean_flow_min": 31.09651620952013,
+      "Week": 7.3533333333333335
+    },
+    {
+      "Hour": 552,
+      "Displays": 49,
+      "Total_flow_min": 1326.4164816576304,
+      "Mean_flow_min": 27.069724115461845,
+      "Week": 7.366666666666666
+    },
+    {
+      "Hour": 553,
+      "Displays": 49,
+      "Total_flow_min": 1343.7302955132254,
+      "Mean_flow_min": 27.423067255371947,
+      "Week": 7.38
+    },
+    {
+      "Hour": 554,
+      "Displays": 50,
+      "Total_flow_min": 1358.0817546628823,
+      "Mean_flow_min": 27.161635093257647,
+      "Week": 7.3933333333333335
+    },
+    {
+      "Hour": 555,
+      "Displays": 49,
+      "Total_flow_min": 1326.492914378723,
+      "Mean_flow_min": 27.071283966912716,
+      "Week": 7.406666666666666
+    },
+    {
+      "Hour": 556,
+      "Displays": 39,
+      "Total_flow_min": 1467.405445379896,
+      "Mean_flow_min": 37.625780650766565,
+      "Week": 7.42
+    },
+    {
+      "Hour": 557,
+      "Displays": 55,
+      "Total_flow_min": 1935.019612459488,
+      "Mean_flow_min": 35.18217477199069,
+      "Week": 7.433333333333334
+    },
+    {
+      "Hour": 558,
+      "Displays": 52,
+      "Total_flow_min": 1531.788732913694,
+      "Mean_flow_min": 29.457475632955656,
+      "Week": 7.446666666666666
+    },
+    {
+      "Hour": 559,
+      "Displays": 47,
+      "Total_flow_min": 1308.8637695144207,
+      "Mean_flow_min": 27.84816530881746,
+      "Week": 7.46
+    },
+    {
+      "Hour": 560,
+      "Displays": 49,
+      "Total_flow_min": 1369.0014938486129,
+      "Mean_flow_min": 27.938805996910467,
+      "Week": 7.473333333333334
+    },
+    {
+      "Hour": 561,
+      "Displays": 51,
+      "Total_flow_min": 1453.332995014076,
+      "Mean_flow_min": 28.496725392432865,
+      "Week": 7.486666666666666
+    },
+    {
+      "Hour": 562,
+      "Displays": 49,
+      "Total_flow_min": 1366.4095315088853,
+      "Mean_flow_min": 27.88590880630378,
+      "Week": 7.5
+    },
+    {
+      "Hour": 563,
+      "Displays": 49,
+      "Total_flow_min": 1381.6286044173683,
+      "Mean_flow_min": 28.1965021309667,
+      "Week": 7.513333333333334
+    },
+    {
+      "Hour": 564,
+      "Displays": 49,
+      "Total_flow_min": 1336.3414237903053,
+      "Mean_flow_min": 27.27227395490419,
+      "Week": 7.526666666666666
+    },
+    {
+      "Hour": 565,
+      "Displays": 49,
+      "Total_flow_min": 1353.6549976762396,
+      "Mean_flow_min": 27.62561219747428,
+      "Week": 7.54
+    },
+    {
+      "Hour": 566,
+      "Displays": 46,
+      "Total_flow_min": 1252.2298754155129,
+      "Mean_flow_min": 27.22238859598941,
+      "Week": 7.553333333333334
+    },
+    {
+      "Hour": 567,
+      "Displays": 48,
+      "Total_flow_min": 1353.6127653246076,
+      "Mean_flow_min": 28.200265944262657,
+      "Week": 7.566666666666666
+    },
+    {
+      "Hour": 568,
+      "Displays": 33,
+      "Total_flow_min": 987.7703445182051,
+      "Mean_flow_min": 29.932434682369852,
+      "Week": 7.58
+    },
+    {
+      "Hour": 569,
+      "Displays": 41,
+      "Total_flow_min": 2063.946844516984,
+      "Mean_flow_min": 50.34016693943864,
+      "Week": 7.593333333333334
+    },
+    {
+      "Hour": 570,
+      "Displays": 57,
+      "Total_flow_min": 2864.9719261039863,
+      "Mean_flow_min": 50.26266537024537,
+      "Week": 7.6066666666666665
+    },
+    {
+      "Hour": 571,
+      "Displays": 52,
+      "Total_flow_min": 2114.428281503533,
+      "Mean_flow_min": 40.6620823366064,
+      "Week": 7.62
+    },
+    {
+      "Hour": 572,
+      "Displays": 56,
+      "Total_flow_min": 1801.3010734475538,
+      "Mean_flow_min": 32.166090597277744,
+      "Week": 7.633333333333334
+    },
+    {
+      "Hour": 573,
+      "Displays": 48,
+      "Total_flow_min": 1313.9598100030853,
+      "Mean_flow_min": 27.37416270839761,
+      "Week": 7.6466666666666665
+    },
+    {
+      "Hour": 574,
+      "Displays": 50,
+      "Total_flow_min": 1339.2081861877884,
+      "Mean_flow_min": 26.784163723755768,
+      "Week": 7.66
+    },
+    {
+      "Hour": 575,
+      "Displays": 48,
+      "Total_flow_min": 1311.0444256574629,
+      "Mean_flow_min": 27.313425534530477,
+      "Week": 7.673333333333333
+    },
+    {
+      "Hour": 576,
+      "Displays": 42,
+      "Total_flow_min": 1486.3129547440406,
+      "Mean_flow_min": 35.38840368438192,
+      "Week": 7.6866666666666665
+    },
+    {
+      "Hour": 577,
+      "Displays": 54,
+      "Total_flow_min": 1732.1818510025626,
+      "Mean_flow_min": 32.07744168523264,
+      "Week": 7.7
+    },
+    {
+      "Hour": 578,
+      "Displays": 48,
+      "Total_flow_min": 1299.6995553885354,
+      "Mean_flow_min": 27.077074070594488,
+      "Week": 7.713333333333333
+    },
+    {
+      "Hour": 579,
+      "Displays": 46,
+      "Total_flow_min": 1241.8829222990028,
+      "Mean_flow_min": 26.997454832587017,
+      "Week": 7.726666666666667
+    },
+    {
+      "Hour": 580,
+      "Displays": 37,
+      "Total_flow_min": 1217.517016641032,
+      "Mean_flow_min": 32.90586531462248,
+      "Week": 7.74
+    },
+    {
+      "Hour": 581,
+      "Displays": 16,
+      "Total_flow_min": 1088.311036098843,
+      "Mean_flow_min": 68.01943975617769,
+      "Week": 7.753333333333333
+    },
+    {
+      "Hour": 582,
+      "Displays": 42,
+      "Total_flow_min": 3685.454309112538,
+      "Mean_flow_min": 87.74891212172709,
+      "Week": 7.766666666666667
+    },
+    {
+      "Hour": 583,
+      "Displays": 55,
+      "Total_flow_min": 4682.278990388803,
+      "Mean_flow_min": 85.13234527979643,
+      "Week": 7.78
+    },
+    {
+      "Hour": 584,
+      "Displays": 55,
+      "Total_flow_min": 4102.540474041947,
+      "Mean_flow_min": 74.59164498258086,
+      "Week": 7.793333333333333
+    },
+    {
+      "Hour": 585,
+      "Displays": 55,
+      "Total_flow_min": 3548.741553711123,
+      "Mean_flow_min": 64.5225737038386,
+      "Week": 7.806666666666667
+    },
+    {
+      "Hour": 586,
+      "Displays": 55,
+      "Total_flow_min": 2995.343455828828,
+      "Mean_flow_min": 54.460790105978695,
+      "Week": 7.82
+    },
+    {
+      "Hour": 587,
+      "Displays": 14,
+      "Total_flow_min": 938.8779308955782,
+      "Mean_flow_min": 67.06270934968416,
+      "Week": 7.833333333333333
+    },
+    {
+      "Hour": 588,
+      "Displays": 57,
+      "Total_flow_min": 5407.355342123919,
+      "Mean_flow_min": 94.86588319515648,
+      "Week": 7.846666666666667
+    },
+    {
+      "Hour": 589,
+      "Displays": 68,
+      "Total_flow_min": 5118.2708623098215,
+      "Mean_flow_min": 75.26868915161502,
+      "Week": 7.86
+    },
+    {
+      "Hour": 590,
+      "Displays": 72,
+      "Total_flow_min": 3295.8792886825904,
+      "Mean_flow_min": 45.77610123170265,
+      "Week": 7.873333333333333
+    },
+    {
+      "Hour": 591,
+      "Displays": 52,
+      "Total_flow_min": 1451.9856565086452,
+      "Mean_flow_min": 27.922801086704716,
+      "Week": 7.886666666666667
+    },
+    {
+      "Hour": 592,
+      "Displays": 50,
+      "Total_flow_min": 1376.3337463787827,
+      "Mean_flow_min": 27.526674927575655,
+      "Week": 7.9
+    },
+    {
+      "Hour": 593,
+      "Displays": 51,
+      "Total_flow_min": 1418.1675795675037,
+      "Mean_flow_min": 27.807207442500072,
+      "Week": 7.913333333333333
+    },
+    {
+      "Hour": 594,
+      "Displays": 49,
+      "Total_flow_min": 1360.9183135655767,
+      "Mean_flow_min": 27.77384313399136,
+      "Week": 7.926666666666667
+    },
+    {
+      "Hour": 595,
+      "Displays": 16,
+      "Total_flow_min": 467.2500803859439,
+      "Mean_flow_min": 29.203130024121492,
+      "Week": 7.94
+    },
+    {
+      "Hour": 596,
+      "Displays": 40,
+      "Total_flow_min": 3147.063951363961,
+      "Mean_flow_min": 78.67659878409903,
+      "Week": 7.953333333333333
+    },
+    {
+      "Hour": 597,
+      "Displays": 57,
+      "Total_flow_min": 4159.006835508888,
+      "Mean_flow_min": 72.96503220191032,
+      "Week": 7.966666666666667
+    },
+    {
+      "Hour": 598,
+      "Displays": 57,
+      "Total_flow_min": 3591.4688397566492,
+      "Mean_flow_min": 63.00822525888859,
+      "Week": 7.98
+    },
+    {
+      "Hour": 599,
+      "Displays": 56,
+      "Total_flow_min": 2964.6533134304045,
+      "Mean_flow_min": 52.94023773982865,
+      "Week": 7.993333333333333
+    }
+  ]
+}

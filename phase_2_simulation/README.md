@@ -7,6 +7,18 @@ An Arena-style discrete-event model of the Phase 1 LCD plant plan. It covers:
 - cross-trained operator pools,
 - scrap, planned maintenance and breakdowns.
 
+## Current equipment plan
+
+Retain the original machine counts: **23 in Year 1, 28 in Year 2, and 34 in Year 3**. This includes **two machines at 8-A in Year 1** and **three at 6-A in Year 3**. Both reductions were tested and rejected because the equipment savings did not justify higher queues, WIP, and flow time. SPC and the 75% setup-time reduction remain in place.
+
+See the [current machine/utilization tables](presentation_documentation/machine_counts_utilization_summary.md). The [8-A comparison](presentation_documentation/8a_machine_reduction_validation.md) and [6-A comparison](presentation_documentation/6a_machine_reduction_validation.md) are retained as evaluated alternatives, not the current plan.
+
+Individual-display SPC copy: [PNG](outputs/photos/year3_individual_flow_time_spc.png) · [SVG](outputs/photos/year3_individual_flow_time_spc.svg). One point per completed display with individuals control limits; the original hourly chart is retained. Rebuild with `python3 phase_2_simulation/export_year3_individual_spc.py`.
+
+Weighted presentation chart: [Year 3 volume-weighted flow time](outputs/photos/year3_weighted_flow_time.png) ([SVG](outputs/photos/year3_weighted_flow_time.svg)); hourly means weighted by completed volume. Rebuild with `python3 phase_2_simulation/export_year3_weighted_flow_time.py`.
+
+Presentation chart: [Year 3 flow-time control charts](presentation_documentation/year3_flow_time_spc_presentation.md), with PNG and SVG exports. The notebook’s Section 10 shows this simplified view; detailed SPC diagnostics remain below it.
+
 ## Run it
 ```bash
 pip install -r requirements.txt
@@ -38,6 +50,10 @@ reps, summary = run_replications(get_scenario(3, operators={"Fab": 8}), n=10, n_
 | `lcd_simulation.ipynb` | The working notebook. |
 | `phase2_assumptions_simulation.ipynb` | Executed simulation of `phase2_assumptions.md`: station-wide setup teams, mixed products, and ten-replication policy comparisons. |
 | `phase2_assumptions_comparison.csv` | Mean KPIs exported by the assumptions notebook. |
+| `scan_year3_machine_sensitivity.py` | Small Year 3 scan: baseline plus individual ±1-machine changes, 23 configurations × 5 replications. |
+| [Small machine sensitivity scan](presentation_documentation/year3_machine_sensitivity_summary.md) | Equipment costs, utilization, output, WIP, flow time, and plots; screening only. |
+| `check_year3_extra_machines.py` | Experimental individual and cumulative additions at Year 3 stations above 80% utilization; ten full-year replications per configuration. |
+| [Extra-machine experiment](presentation_documentation/year3_extra_machines_experiment.md) | Results for 9-M, 10-M, and 1-M additions; adopted equipment plan unchanged. |
 
 ## Scenario switches (`get_scenario(year, ...)`)
 | Switch | Default | What it does |
