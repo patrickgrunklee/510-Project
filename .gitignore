@@ -1,10 +1,17 @@
 # Python bytecode (regenerated on every run; causes merge conflicts)
 __pycache__/
 *.py[cod]
+
+# Office / Visio documents (live in OneDrive, not git)
 *.vsdx
 *.docx
 *.xlsx
 *.pptx
+# Office lock/temp files created while a document is open
+~$*
 
 # Jupyter autosave
 .ipynb_checkpoints/
+
+# macOS
+.DS_Store
