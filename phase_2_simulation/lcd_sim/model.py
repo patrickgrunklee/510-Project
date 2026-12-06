@@ -139,6 +139,7 @@ class Machine:
         self.name = f"{station.name}#{idx + 1}"
         self.state, self.last_change = "Idle", sim.env.now
         self.state_time = dict.fromkeys(MACHINE_STATES, 0.0)
+        self.state_log = []                     # bounded post-warm-up intervals for machine timelines
         self.last_model = None
         self.lot_id = None
         self.prepared = set()                   # lots this machine is set up for (staggered workcell setup)
@@ -148,6 +149,11 @@ class Machine:
 
     def set_state(self, s):
         now = self.sim.env.now
+        if self.sim.sc.keep_logs:
+            start = max(self.last_change, self.sim.stat_start)
+            end = min(now, self.sim.log_end)
+            if end > start:
+                self.state_log.append((self.state, start, end))
         self.state_time[self.state] += now - self.last_change
         self.state, self.last_change = s, now
 

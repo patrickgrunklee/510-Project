@@ -1,0 +1,23 @@
+{
+  "year": 3,
+  "seed": 1,
+  "station": "5-A",
+  "focus_lot": 13,
+  "focus_model": "M1080",
+  "setup_staggered": true,
+  "setup_scope": "workcell",
+  "warmup_weeks": 2,
+  "measured_weeks": 1,
+  "zoom_start_after_warmup_min": 572.3082961066684,
+  "zoom_end_after_warmup_min": 645.3921789556589,
+  "focus_setups_with_other_machine_processing": [
+    "5-A#2",
+    "5-A#4",
+    "5-A#6",
+    "5-A#5",
+    "5-A#1",
+    "5-A#3"
+  ],
+  "focus_setup_count": 6,
+  "all_station_setup_count": 120
+}
